@@ -1,0 +1,214 @@
+{
+  "DATA": {
+    "https://github.com/Andrewst22/xash3d-ps4-port/releases/download/1.0.0V/Xash3d.pkg": {
+      "title_id": "PORT00001",
+      "region": "ALL",
+      "name": "xash3d ps4 port",
+      "version": "1.0.0V",
+      "release": "2026-11-26",
+      "size": 27000832,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/Backporter/ps4_remote_pkg_installer-OOSDK/releases/download/1.0/IV0000-KPBR01111_00-AAAAAAAAAAAAAAAA.pkg": {
+      "title_id": "PORT00002",
+      "region": "ALL",
+      "name": "ps4 remote pkg installer OOSDK",
+      "version": "1.0",
+      "release": "2022-01-17",
+      "size": 6619136,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/EmiiBytee/Touhou-PS4/releases/download/v1.1.0/TH06.ps4-thin.pkg": {
+      "title_id": "PORT00003",
+      "region": "ALL",
+      "name": "Touhou PS4",
+      "version": "1.1.0",
+      "release": "2026-09-23",
+      "size": 9109504,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/EmiiBytee/np2kai-ps4/releases/download/v1.1/IV0000-BREW00984_00-NP2KAIBOOTSTRAP0.pkg": {
+      "title_id": "PORT00004",
+      "region": "ALL",
+      "name": "np2kai ps4",
+      "version": "1.1",
+      "release": "2026-11-07",
+      "size": 9895936,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/KSOFCCS/FunkinNative/releases/download/v1.0.1/FunkinNative-1.0.1.pkg": {
+      "title_id": "PORT00005",
+      "region": "ALL",
+      "name": "FunkinNative",
+      "version": "1.0.1",
+      "release": "2026-12-19",
+      "size": 108134400,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/NoaCLB/go-ps4/releases/download/v0.1.0/IV0001-GHEL00000_00-GHEL000000100000.pkg": {
+      "title_id": "PORT00006",
+      "region": "ALL",
+      "name": "go ps4",
+      "version": "0.1.0",
+      "release": "2026-12-04",
+      "size": 6619136,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/PortIS4/PortIS-Store/releases/download/v1/IV0000-PORT00001_00-PORTIS0000000000.pkg": {
+      "title_id": "PORT00007",
+      "region": "ALL",
+      "name": "PortIS Store",
+      "version": "1",
+      "release": "2026-12-06",
+      "size": 339804160,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/RuxaXa/ps4-dropbear-ssh/releases/download/v1.07-build57/IV0000-BREW00010_00-DROPBEARSSH00000.pkg": {
+      "title_id": "PORT00008",
+      "region": "ALL",
+      "name": "ps4 dropbear ssh",
+      "version": "1.07-build57",
+      "release": "2026-07-30",
+      "size": 6619136,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/Vld439/PS4Mount-PS4/releases/download/v0.7.4-fix/ps4mount-panel.pkg": {
+      "title_id": "PORT00009",
+      "region": "ALL",
+      "name": "PS4Mount PS4",
+      "version": "0.7.4-fix",
+      "release": "2026-10-31",
+      "size": 6619136,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/ayka-667/SysDVRClient-PS4/releases/download/v1.2.0/IV0000-SDVR00001_00-SYSDVRPS4CLIENT0.pkg": {
+      "title_id": "PORT00010",
+      "region": "ALL",
+      "name": "SysDVRClient PS4",
+      "version": "1.2.0",
+      "release": "2026-10-29",
+      "size": 6619136,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/bielstar123-source/stremio-ps4-nativo/releases/download/ps4/Stremio-PS4-0.5.0.pkg": {
+      "title_id": "PORT00011",
+      "region": "ALL",
+      "name": "stremio ps4 nativo",
+      "version": "ps4",
+      "release": "2026-10-07",
+      "size": 37486592,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/esga1124-sudo/Saeko-PS4-Port/releases/download/v1.0.0/SaekoPS4-Clean.pkg": {
+      "title_id": "PORT00012",
+      "region": "ALL",
+      "name": "Saeko PS4 Port",
+      "version": "1.0.0",
+      "release": "2026-12-20",
+      "size": 6619136,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/fatzyk/nfsu2ps4/releases/download/release-1.1/NFSU2-PS4-1.1.pkg": {
+      "title_id": "PORT00013",
+      "region": "ALL",
+      "name": "nfsu2ps4",
+      "version": "release-1.1",
+      "release": "2026-11-27",
+      "size": 64159744,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/felipebasurto/caliza/releases/download/v0.7.0/caliza-v0.7.0-ps4.pkg": {
+      "title_id": "PORT00014",
+      "region": "ALL",
+      "name": "caliza",
+      "version": "0.7.0",
+      "release": "2026-12-18",
+      "size": 64684032,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/iHaiDeeZ/SpaceCadetPinball-PS4/releases/download/v1.00/SpaceCadetPinball-iHaiDeeZ-v01.00.pkg": {
+      "title_id": "PORT00015",
+      "region": "ALL",
+      "name": "SpaceCadetPinball PS4",
+      "version": "1.00",
+      "release": "2026-11-14",
+      "size": 52166656,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/iHaiDeeZ/love-ps4/releases/download/v11.4-ps4.1/IV0000-LOVE00000_00-LOVE000000000000.pkg": {
+      "title_id": "PORT00016",
+      "region": "ALL",
+      "name": "love ps4",
+      "version": "11.4-ps4.1",
+      "release": "2026-09-26",
+      "size": 13434880,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/iHaiDeeZ/mari0-ps4/releases/download/v1.6-ps4.1/IV0000-MARI00006_00-MARI000000000000.pkg": {
+      "title_id": "PORT00017",
+      "region": "ALL",
+      "name": "mari0 ps4",
+      "version": "1.6-ps4.1",
+      "release": "2026-09-26",
+      "size": 28377088,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/joaopradott-spec/TPSLauncher/releases/download/v02.10/TPSLauncher-02.10.pkg": {
+      "title_id": "PORT00018",
+      "region": "ALL",
+      "name": "TPSLauncher",
+      "version": "02.10",
+      "release": "2026-12-04",
+      "size": 734724096,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/narezy/UMG/releases/download/v0.1.1/umg-0.1.1-ps4.pkg": {
+      "title_id": "PORT00019",
+      "region": "ALL",
+      "name": "UMG",
+      "version": "0.1.1",
+      "release": "2026-12-11",
+      "size": 6619136,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/neiove/Sm64coopdx-ps4/releases/download/1.0.0/IV0000-SMCD00001_00-SM64COOPDXPS4000.pkg": {
+      "title_id": "PORT00020",
+      "region": "ALL",
+      "name": "Sm64coopdx ps4",
+      "version": "1.0.0",
+      "release": "2026-11-16",
+      "size": 114163712,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/sunnier111/Angry-Birds-Epic-PS4-PORT/releases/download/setup-01.03-game-01.02/AngryBirdsEpic-PS4-Game.pkg": {
+      "title_id": "PORT00021",
+      "region": "ALL",
+      "name": "Angry Birds Epic PS4 PORT",
+      "version": "setup-01.03-game-01.02",
+      "release": "2026-12-15",
+      "size": 2143879168,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    }
+  }
+}
