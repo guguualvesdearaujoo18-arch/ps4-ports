@@ -1,7 +1,97 @@
 {
   "DATA": {
-    "https://github.com/AldySan/ps4_remote_pkg_installer_nextgen/releases/download/v0.0.10/RemotePkgInstallerNextGen-0.0.10.pkg": {
+    "https://github.com/Al-Azif/ps4-payload-guest/releases/download/v0.98/IV0000-AZIF00003_00-PAYLOADGUEST0000.pkg": {
       "title_id": "PORT00001",
+      "region": "ALL",
+      "name": "ps4 payload guest",
+      "version": "0.98",
+      "release": "2022-04-05",
+      "size": 34865152,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/Al-Azif/ps4-payload-guest/releases/download/v0.97/IV0000-AZIF00003_00-PAYLOADGUEST0000.pkg": {
+      "title_id": "PORT00002",
+      "region": "ALL",
+      "name": "ps4 payload guest",
+      "version": "0.97",
+      "release": "2022-01-14",
+      "size": 34930688,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/Al-Azif/ps4-payload-guest/releases/download/v0.96/IV0000-AZIF00003_00-PAYLOADGUEST0000.pkg": {
+      "title_id": "PORT00003",
+      "region": "ALL",
+      "name": "ps4 payload guest",
+      "version": "0.96",
+      "release": "2021-12-17",
+      "size": 34799616,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/Al-Azif/ps4-skeleton/releases/download/v1.02/IV0000-AZIF00000_00-SKELETON00000000.pkg": {
+      "title_id": "PORT00004",
+      "region": "ALL",
+      "name": "ps4 skeleton",
+      "version": "1.02",
+      "release": "2021-12-15",
+      "size": 6619136,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/Al-Azif/ps4-skeleton/releases/download/v1.0.1/IV0000-AZIF00000_00-SKELETON00000000.pkg": {
+      "title_id": "PORT00005",
+      "region": "ALL",
+      "name": "ps4 skeleton",
+      "version": "1.0.1",
+      "release": "2021-11-01",
+      "size": 6619136,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/Al-Azif/ps4-skeleton/releases/download/v1.0.0/IV0000-AZIF00000_00-SKELETON00000000.pkg": {
+      "title_id": "PORT00006",
+      "region": "ALL",
+      "name": "ps4 skeleton",
+      "version": "1.0.0",
+      "release": "2021-10-31",
+      "size": 6619136,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/Al-Azif/ps4-vibe/releases/download/v1.02/IV0000-AZIF00001_00-PS4VIBE000000000.pkg": {
+      "title_id": "PORT00007",
+      "region": "ALL",
+      "name": "ps4 vibe",
+      "version": "1.02",
+      "release": "2021-12-15",
+      "size": 6619136,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/Al-Azif/ps4-vibe/releases/download/v1.0.1/IV0000-AZIF00001_00-PS4VIBE000000000.pkg": {
+      "title_id": "PORT00008",
+      "region": "ALL",
+      "name": "ps4 vibe",
+      "version": "1.0.1",
+      "release": "2021-11-01",
+      "size": 6619136,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/Al-Azif/ps4-vibe/releases/download/v1.0.0/IV0000-AZIF00001_00-PS4VIBE000000000.pkg": {
+      "title_id": "PORT00009",
+      "region": "ALL",
+      "name": "ps4 vibe",
+      "version": "1.0.0",
+      "release": "2021-10-31",
+      "size": 6619136,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/AldySan/ps4_remote_pkg_installer_nextgen/releases/download/v0.0.10/RemotePkgInstallerNextGen-0.0.10.pkg": {
+      "title_id": "PORT00010",
       "region": "ALL",
       "name": "ps4 remote pkg installer nextgen",
       "version": "0.0.10",
@@ -10,8 +100,28 @@
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
+    "https://github.com/AldySan/ps4_remote_pkg_installer_nextgen/releases/download/v0.0.10-rc1/RemotePkgInstallerNextGen-0.0.10-rc1.pkg": {
+      "title_id": "PORT00011",
+      "region": "ALL",
+      "name": "ps4 remote pkg installer nextgen",
+      "version": "0.0.10-rc1",
+      "release": "2026-11-13",
+      "size": 6619136,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/AldySan/ps4_remote_pkg_installer_nextgen/releases/download/v0.0.9/RemotePkgInstallerNextGen-0.0.9.pkg": {
+      "title_id": "PORT00012",
+      "region": "ALL",
+      "name": "ps4 remote pkg installer nextgen",
+      "version": "0.0.9",
+      "release": "2026-11-10",
+      "size": 6619136,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
     "https://github.com/Backporter/ps4_remote_pkg_installer-OOSDK/releases/download/1.0/IV0000-KPBR01111_00-AAAAAAAAAAAAAAAA.pkg": {
-      "title_id": "PORT00002",
+      "title_id": "PORT00013",
       "region": "ALL",
       "name": "ps4 remote pkg installer OOSDK",
       "version": "1.0",
@@ -21,7 +131,7 @@
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
     "https://github.com/EmiiBytee/np2kai-ps4/releases/download/v1.1/IV0000-BREW00984_00-NP2KAIBOOTSTRAP0.pkg": {
-      "title_id": "PORT00003",
+      "title_id": "PORT00014",
       "region": "ALL",
       "name": "np2kai ps4",
       "version": "1.1",
@@ -30,8 +140,28 @@
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
+    "https://github.com/EmiiBytee/np2kai-ps4/releases/download/v1.0/IV0000-BREW00984_00-NP2KAIBOOTSTRAP0.pkg": {
+      "title_id": "PORT00015",
+      "region": "ALL",
+      "name": "np2kai ps4",
+      "version": "1.0",
+      "release": "2026-07-28",
+      "size": 9109504,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/GoldHEN/GoldHEN_Cheat_Manager/releases/download/v1.1.4/IV0000-GOLD00777_00-GOLDCHEATS000PS4.pkg": {
+      "title_id": "PORT00016",
+      "region": "ALL",
+      "name": "GoldHEN Cheat Manager",
+      "version": "1.1.4",
+      "release": "2024-01-02",
+      "size": 17563648,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
     "https://github.com/HyperNfs/godot-pck-loader/releases/download/v00.16/Godot-GPU-Diagnostic-00.16.pkg": {
-      "title_id": "PORT00004",
+      "title_id": "PORT00017",
       "region": "ALL",
       "name": "godot pck loader",
       "version": "00.16",
@@ -41,7 +171,7 @@
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
     "https://github.com/ItsJokerZz/FPKGi/releases/download/v1.10.0/FPKGi_v1.10.0-release.pkg": {
-      "title_id": "PORT00005",
+      "title_id": "PORT00018",
       "region": "ALL",
       "name": "FPKGi",
       "version": "1.10.0",
@@ -50,8 +180,28 @@
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
+    "https://github.com/ItsJokerZz/FPKGi/releases/download/v1.01.1/FPKGi_v1.01.1-release.pkg": {
+      "title_id": "PORT00019",
+      "region": "ALL",
+      "name": "FPKGi",
+      "version": "1.01.1",
+      "release": "2025-09-17",
+      "size": 85262336,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/ItsJokerZz/FPKGi/releases/download/v1.01.0/FPKGi_v1.01.0-release.pkg": {
+      "title_id": "PORT00020",
+      "region": "ALL",
+      "name": "FPKGi",
+      "version": "1.01.0",
+      "release": "2025-09-11",
+      "size": 85262336,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
     "https://github.com/Jorditomasg/ps4-game-language/releases/download/v1.00/GameLanguage-v01.00.pkg": {
-      "title_id": "PORT00006",
+      "title_id": "PORT00021",
       "region": "ALL",
       "name": "ps4 game language",
       "version": "1.00",
@@ -61,7 +211,7 @@
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
     "https://github.com/KSOFCCS/FunkinNative/releases/download/v1.0.1/FunkinNative-1.0.1.pkg": {
-      "title_id": "PORT00007",
+      "title_id": "PORT00022",
       "region": "ALL",
       "name": "FunkinNative",
       "version": "1.0.1",
@@ -70,10 +220,30 @@
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
-    "https://github.com/LightningMods/PS4-Store/releases/download/4.5/Store-R2-Legacy.pkg": {
-      "title_id": "PORT00008",
+    "https://github.com/KSOFCCS/FunkinNative/releases/download/v1.0.0/FunkinNative-1.0.0.pkg": {
+      "title_id": "PORT00023",
       "region": "ALL",
-      "name": "PS4 Store",
+      "name": "FunkinNative",
+      "version": "1.0.0",
+      "release": "2026-12-14",
+      "size": 108068864,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/LightningMods/PS4-Store/releases/download/4.5/Store-R2-Legacy.pkg": {
+      "title_id": "PORT00024",
+      "region": "ALL",
+      "name": "Store R2 Legacy",
+      "version": "4.5",
+      "release": "2023-05-19",
+      "size": 24772608,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/LightningMods/PS4-Store/releases/download/4.5/Store-R2.pkg": {
+      "title_id": "PORT00025",
+      "region": "ALL",
+      "name": "Store R2",
       "version": "4.5",
       "release": "2023-05-19",
       "size": 24772608,
@@ -81,7 +251,7 @@
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
     "https://github.com/LightningMods/temp/releases/download/v9.99/Live.Die.Repeat.LAPY10024.-.1.01.pkg": {
-      "title_id": "PORT00009",
+      "title_id": "PORT00026",
       "region": "ALL",
       "name": "temp",
       "version": "9.99",
@@ -91,7 +261,7 @@
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
     "https://github.com/MDashK/Sonic-2-SMS-Remake-PS4/releases/download/v2.9.2-ps4/IV0000-SMSR00002_00-SONIC2SMSREMAKE0.PKG": {
-      "title_id": "PORT00010",
+      "title_id": "PORT00027",
       "region": "ALL",
       "name": "Sonic 2 SMS Remake PS4",
       "version": "2.9.2-ps4",
@@ -101,7 +271,7 @@
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
     "https://github.com/MDashK/Sonic-Time-Twisted-PS4/releases/download/v1.1.2.1-ps4/IV0001-OVBD00001_00-SONICTIMETWISTED-A0100-V0112.pkg": {
-      "title_id": "PORT00011",
+      "title_id": "PORT00028",
       "region": "ALL",
       "name": "Sonic Time Twisted PS4",
       "version": "1.1.2.1-ps4",
@@ -111,7 +281,7 @@
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
     "https://github.com/MDashK/sonic-1-sms-remake-ps4/releases/download/v1.9.2-ps4/IV0000-SMSR00001_00-SONIC1SMSREMAKE0.PKG": {
-      "title_id": "PORT00012",
+      "title_id": "PORT00029",
       "region": "ALL",
       "name": "sonic 1 sms remake ps4",
       "version": "1.9.2-ps4",
@@ -121,7 +291,7 @@
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
     "https://github.com/Master-s/GenWebServer/releases/download/1.0/WJGS00001.pkg": {
-      "title_id": "PORT00013",
+      "title_id": "PORT00030",
       "region": "ALL",
       "name": "GenWebServer",
       "version": "1.0",
@@ -131,7 +301,7 @@
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
     "https://github.com/Master-s/airpsx/releases/download/1.0/AIRP00001.pkg": {
-      "title_id": "PORT00014",
+      "title_id": "PORT00031",
       "region": "ALL",
       "name": "airpsx",
       "version": "1.0",
@@ -141,19 +311,39 @@
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
     "https://github.com/Master-s/apps/releases/download/1.0.0/IV0002-ASBO00001_00-DTESTBTT00000000-A0100-V0102.pkg": {
-      "title_id": "PORT00015",
+      "title_id": "PORT00032",
       "region": "ALL",
-      "name": "apps",
+      "name": "IV0002 ASBO00001 00 DTESTBTT00000000 A0100 V0102",
       "version": "1.0.0",
       "release": "2023-08-23",
       "size": 64487424,
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
-    "https://github.com/Master-s/etaHEN/releases/download/1.0/COXA00000_Games.pkg": {
-      "title_id": "PORT00016",
+    "https://github.com/Master-s/apps/releases/download/1.0.0/IV0002-ASBO00001_00-DTESTBTT00000000-A0100-V0200.pkg": {
+      "title_id": "PORT00033",
       "region": "ALL",
-      "name": "etaHEN",
+      "name": "IV0002 ASBO00001 00 DTESTBTT00000000 A0100 V0200",
+      "version": "1.0.0",
+      "release": "2023-08-23",
+      "size": 76742656,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/Master-s/etaHEN/releases/download/1.0/COXA00000_Games.pkg": {
+      "title_id": "PORT00034",
+      "region": "ALL",
+      "name": "COXA00000 Games",
+      "version": "1.0",
+      "release": "2024-12-25",
+      "size": 12203970,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/Master-s/etaHEN/releases/download/1.0/COXA00001_Media.pkg": {
+      "title_id": "PORT00035",
+      "region": "ALL",
+      "name": "COXA00001 Media",
       "version": "1.0",
       "release": "2024-12-25",
       "size": 12203970,
@@ -161,27 +351,217 @@
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
     "https://github.com/Mayo1970/ioQuake3-PS4/releases/download/1.8/IV0000-QUAK03000_00-IOQ3PS4PORT00000.pkg": {
-      "title_id": "PORT00017",
+      "title_id": "PORT00036",
       "region": "ALL",
-      "name": "ioQuake3 PS4",
+      "name": "IV0000 QUAK03000 00 IOQ3PS4PORT00000",
       "version": "1.8",
       "release": "2026-09-20",
       "size": 13762560,
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
-    "https://github.com/MoHadiShibli/Control4Free/releases/download/v1.3.1/Control4Free-1.3.1.pkg": {
-      "title_id": "PORT00018",
+    "https://github.com/Mayo1970/ioQuake3-PS4/releases/download/1.8/IV0000-QUAK03001_00-IOQ3PS4PORT00000.pkg": {
+      "title_id": "PORT00037",
       "region": "ALL",
-      "name": "Control4Free",
+      "name": "IV0000 QUAK03001 00 IOQ3PS4PORT00000",
+      "version": "1.8",
+      "release": "2026-09-20",
+      "size": 13762560,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/Mayo1970/ioQuake3-PS4/releases/download/1.8/IV0000-QUAK03002_00-IOQ3PS4PORT00000.pkg": {
+      "title_id": "PORT00038",
+      "region": "ALL",
+      "name": "IV0000 QUAK03002 00 IOQ3PS4PORT00000",
+      "version": "1.8",
+      "release": "2026-09-20",
+      "size": 13762560,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/Mayo1970/ioQuake3-PS4/releases/download/1.8/IV0000-QUAK03003_00-IOQ3PS4PORT00000.pkg": {
+      "title_id": "PORT00039",
+      "region": "ALL",
+      "name": "IV0000 QUAK03003 00 IOQ3PS4PORT00000",
+      "version": "1.8",
+      "release": "2026-09-20",
+      "size": 13107200,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/Mayo1970/ioQuake3-PS4/releases/download/1.8/IV0000-QUAK03004_00-IOQ3PS4PORT00000.pkg": {
+      "title_id": "PORT00040",
+      "region": "ALL",
+      "name": "IV0000 QUAK03004 00 IOQ3PS4PORT00000",
+      "version": "1.8",
+      "release": "2026-09-20",
+      "size": 13762560,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/Mayo1970/ioQuake3-PS4/releases/download/1.7/IV0000-QUAK03000_00-IOQ3PS4PORT00000.pkg": {
+      "title_id": "PORT00041",
+      "region": "ALL",
+      "name": "IV0000 QUAK03000 00 IOQ3PS4PORT00000",
+      "version": "1.7",
+      "release": "2026-08-17",
+      "size": 13762560,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/Mayo1970/ioQuake3-PS4/releases/download/1.7/IV0000-QUAK03001_00-IOQ3PS4PORT00000.pkg": {
+      "title_id": "PORT00042",
+      "region": "ALL",
+      "name": "IV0000 QUAK03001 00 IOQ3PS4PORT00000",
+      "version": "1.7",
+      "release": "2026-08-17",
+      "size": 13762560,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/Mayo1970/ioQuake3-PS4/releases/download/1.7/IV0000-QUAK03002_00-IOQ3PS4PORT00000.pkg": {
+      "title_id": "PORT00043",
+      "region": "ALL",
+      "name": "IV0000 QUAK03002 00 IOQ3PS4PORT00000",
+      "version": "1.7",
+      "release": "2026-08-17",
+      "size": 13762560,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/Mayo1970/ioQuake3-PS4/releases/download/1.7/IV0000-QUAK03003_00-IOQ3PS4PORT00000.pkg": {
+      "title_id": "PORT00044",
+      "region": "ALL",
+      "name": "IV0000 QUAK03003 00 IOQ3PS4PORT00000",
+      "version": "1.7",
+      "release": "2026-08-17",
+      "size": 13107200,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/Mayo1970/ioQuake3-PS4/releases/download/1.7/IV0000-QUAK03004_00-IOQ3PS4PORT00000.pkg": {
+      "title_id": "PORT00045",
+      "region": "ALL",
+      "name": "IV0000 QUAK03004 00 IOQ3PS4PORT00000",
+      "version": "1.7",
+      "release": "2026-08-17",
+      "size": 13762560,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/Mayo1970/ioQuake3-PS4/releases/download/1.6/IV0000-QUAK03000_00-IOQ3PS4PORT00000.pkg": {
+      "title_id": "PORT00046",
+      "region": "ALL",
+      "name": "IV0000 QUAK03000 00 IOQ3PS4PORT00000",
+      "version": "1.6",
+      "release": "2026-08-01",
+      "size": 13762560,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/Mayo1970/ioQuake3-PS4/releases/download/1.6/IV0000-QUAK03001_00-IOQ3PS4PORT00000.pkg": {
+      "title_id": "PORT00047",
+      "region": "ALL",
+      "name": "IV0000 QUAK03001 00 IOQ3PS4PORT00000",
+      "version": "1.6",
+      "release": "2026-08-01",
+      "size": 13762560,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/Mayo1970/ioQuake3-PS4/releases/download/1.6/IV0000-QUAK03002_00-IOQ3PS4PORT00000.pkg": {
+      "title_id": "PORT00048",
+      "region": "ALL",
+      "name": "IV0000 QUAK03002 00 IOQ3PS4PORT00000",
+      "version": "1.6",
+      "release": "2026-08-01",
+      "size": 13762560,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/Mayo1970/ioQuake3-PS4/releases/download/1.6/IV0000-QUAK03003_00-IOQ3PS4PORT00000.pkg": {
+      "title_id": "PORT00049",
+      "region": "ALL",
+      "name": "IV0000 QUAK03003 00 IOQ3PS4PORT00000",
+      "version": "1.6",
+      "release": "2026-08-01",
+      "size": 13107200,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/Mayo1970/ioQuake3-PS4/releases/download/1.6/IV0000-QUAK03004_00-IOQ3PS4PORT00000.pkg": {
+      "title_id": "PORT00050",
+      "region": "ALL",
+      "name": "IV0000 QUAK03004 00 IOQ3PS4PORT00000",
+      "version": "1.6",
+      "release": "2026-08-01",
+      "size": 13762560,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/MoHadiShibli/Control4Free/releases/download/v1.3.1/Control4Free-1.3.1.pkg": {
+      "title_id": "PORT00051",
+      "region": "ALL",
+      "name": "Control4Free 1.3.1",
       "version": "1.3.1",
       "release": "2026-10-23",
       "size": 7012352,
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
+    "https://github.com/MoHadiShibli/Control4Free/releases/download/v1.3.1/troubleshooting-Control4Free-1.3.1-diag.pkg": {
+      "title_id": "PORT00052",
+      "region": "ALL",
+      "name": "troubleshooting Control4Free 1.3.1 diag",
+      "version": "1.3.1",
+      "release": "2026-10-23",
+      "size": 7012352,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/MoHadiShibli/Control4Free/releases/download/v1.3.0/Control4Free-1.3.0.pkg": {
+      "title_id": "PORT00053",
+      "region": "ALL",
+      "name": "Control4Free 1.3.0",
+      "version": "1.3.0",
+      "release": "2026-10-22",
+      "size": 6619136,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/MoHadiShibli/Control4Free/releases/download/v1.3.0/troubleshooting-Control4Free-1.3.0-diag.pkg": {
+      "title_id": "PORT00054",
+      "region": "ALL",
+      "name": "troubleshooting Control4Free 1.3.0 diag",
+      "version": "1.3.0",
+      "release": "2026-10-22",
+      "size": 6619136,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/MoHadiShibli/Control4Free/releases/download/v1.2.1/Control4Free-1.2.1-diag.pkg": {
+      "title_id": "PORT00055",
+      "region": "ALL",
+      "name": "Control4Free 1.2.1 diag",
+      "version": "1.2.1",
+      "release": "2026-10-11",
+      "size": 6619136,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/MoHadiShibli/Control4Free/releases/download/v1.2.1/Control4Free-1.2.1.pkg": {
+      "title_id": "PORT00056",
+      "region": "ALL",
+      "name": "Control4Free 1.2.1",
+      "version": "1.2.1",
+      "release": "2026-10-11",
+      "size": 6619136,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
     "https://github.com/Nazky/PS4_GBEmu_FileManager_Unjail/releases/download/2.0/GameBoy.Emulator.POC.pkg": {
-      "title_id": "PORT00019",
+      "title_id": "PORT00057",
       "region": "ALL",
       "name": "PS4 GBEmu FileManager Unjail",
       "version": "2.0",
@@ -190,18 +570,18 @@
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
-    "https://github.com/NichlasEk/AVP-PS4/releases/download/v0.4.0/AvP-PS4-v0.4.0.pkg": {
-      "title_id": "PORT00020",
+    "https://github.com/Nazky/PS4_GBEmu_FileManager_Unjail/releases/download/1.0/GameBoy.Emulator.POC.pkg": {
+      "title_id": "PORT00058",
       "region": "ALL",
-      "name": "AVP PS4",
-      "version": "0.4.0",
-      "release": "2026-10-18",
-      "size": 28246016,
+      "name": "PS4 GBEmu FileManager Unjail",
+      "version": "1.0",
+      "release": "2021-01-06",
+      "size": 66519040,
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
     "https://github.com/NichlasEk/Doom3-Ps4/releases/download/v0.18.0/Doom3-PS4-Playable-Alpha-0.18.pkg": {
-      "title_id": "PORT00021",
+      "title_id": "PORT00059",
       "region": "ALL",
       "name": "Doom3 Ps4",
       "version": "0.18.0",
@@ -210,18 +590,8 @@
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
-    "https://github.com/NichlasEk/OrbisRecompProvisioner/releases/download/worms-installer-0.01/EutherPort-Worms-Installer-0.01.pkg": {
-      "title_id": "PORT00022",
-      "region": "ALL",
-      "name": "OrbisRecompProvisioner",
-      "version": "worms-installer-0.01",
-      "release": "2026-11-29",
-      "size": 13107200,
-      "min_fw": "5.05",
-      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
-    },
     "https://github.com/NichlasEk/PsyDoom-PS4/releases/download/v0.02-ps4-test/PsyDoom-PS4-0.02.pkg": {
-      "title_id": "PORT00023",
+      "title_id": "PORT00060",
       "region": "ALL",
       "name": "PsyDoom PS4",
       "version": "0.02-ps4-test",
@@ -230,18 +600,8 @@
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
-    "https://github.com/Ninedark9/PS4PackageLink/releases/download/v0.6.4/ps4packagelink_en.pkg": {
-      "title_id": "PORT00024",
-      "region": "ALL",
-      "name": "PS4PackageLink",
-      "version": "0.6.4",
-      "release": "2026-10-01",
-      "size": 6619136,
-      "min_fw": "5.05",
-      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
-    },
     "https://github.com/NoaCLB/go-ps4/releases/download/v0.1.0/IV0001-GHEL00000_00-GHEL000000100000.pkg": {
-      "title_id": "PORT00025",
+      "title_id": "PORT00061",
       "region": "ALL",
       "name": "go ps4",
       "version": "0.1.0",
@@ -251,7 +611,7 @@
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
     "https://github.com/OlusenBg/Omni-Station/releases/download/v1.0.0/OMNI-STATION-v1.0.0.pkg": {
-      "title_id": "PORT00026",
+      "title_id": "PORT00062",
       "region": "ALL",
       "name": "Omni Station",
       "version": "1.0.0",
@@ -261,7 +621,7 @@
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
     "https://github.com/OpenOrbis/OpenOrbis-PS4-Toolchain/releases/download/v0.5.2/OpenOrbis.PS4.Toolchain.v0.5.2.pkg": {
-      "title_id": "PORT00027",
+      "title_id": "PORT00063",
       "region": "ALL",
       "name": "OpenOrbis PS4 Toolchain",
       "version": "0.5.2",
@@ -271,7 +631,7 @@
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
     "https://github.com/Outbreak2012/Ao-Oni-ps4-port/releases/download/v1.0.0/IV0000-AONI00001_00-AOONIPS4PORT0000.pkg": {
-      "title_id": "PORT00028",
+      "title_id": "PORT00064",
       "region": "ALL",
       "name": "Ao Oni ps4 port",
       "version": "1.0.0",
@@ -281,7 +641,7 @@
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
     "https://github.com/PapaGeekLab/Fliperama/releases/download/v01.50/Fliperama-v01.50.pkg": {
-      "title_id": "PORT00029",
+      "title_id": "PORT00065",
       "region": "ALL",
       "name": "Fliperama",
       "version": "01.50",
@@ -290,8 +650,18 @@
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
+    "https://github.com/PapaGeekLab/Fliperama/releases/download/v01.00/Fliperama-v01.00.pkg": {
+      "title_id": "PORT00066",
+      "region": "ALL",
+      "name": "Fliperama",
+      "version": "01.00",
+      "release": "2026-12-11",
+      "size": 8388608,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
     "https://github.com/PapaGeekLab/OpenBOR-Orbis/releases/download/v01.00/OpenBOR-PS4-v01.00.pkg": {
-      "title_id": "PORT00030",
+      "title_id": "PORT00067",
       "region": "ALL",
       "name": "OpenBOR Orbis",
       "version": "01.00",
@@ -301,7 +671,7 @@
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
     "https://github.com/PortIS4/PortIS-Store/releases/download/v1/IV0000-PORT00001_00-PORTIS0000000000.pkg": {
-      "title_id": "PORT00031",
+      "title_id": "PORT00068",
       "region": "ALL",
       "name": "PortIS Store",
       "version": "1",
@@ -311,7 +681,7 @@
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
     "https://github.com/R2two/R2RETRO/releases/download/v0.5.13/R2RETRO-v0.5.13-installer-fix.pkg": {
-      "title_id": "PORT00032",
+      "title_id": "PORT00069",
       "region": "ALL",
       "name": "R2RETRO",
       "version": "0.5.13",
@@ -320,8 +690,28 @@
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
+    "https://github.com/R2two/R2RETRO/releases/download/v0.5.11/R2RETRO-v0.5.11-installer-fix.pkg": {
+      "title_id": "PORT00070",
+      "region": "ALL",
+      "name": "R2RETRO",
+      "version": "0.5.11",
+      "release": "2026-10-08",
+      "size": 70582272,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/R2two/R2RETRO/releases/download/v0.5.9/R2RETRO-v0.5.9-installer-fix.pkg": {
+      "title_id": "PORT00071",
+      "region": "ALL",
+      "name": "R2RETRO",
+      "version": "0.5.9",
+      "release": "2026-10-08",
+      "size": 70582272,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
     "https://github.com/Salru13/JKIV/releases/download/v1.00/JKIV-1.00.pkg": {
-      "title_id": "PORT00033",
+      "title_id": "PORT00072",
       "region": "ALL",
       "name": "JKIV",
       "version": "1.00",
@@ -331,7 +721,7 @@
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
     "https://github.com/SirHumza/orbisRPC/releases/download/v1.1/orbisRPC-setup-1.1.pkg": {
-      "title_id": "PORT00034",
+      "title_id": "PORT00073",
       "region": "ALL",
       "name": "orbisRPC",
       "version": "1.1",
@@ -340,8 +730,18 @@
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
+    "https://github.com/SirHumza/orbisRPC/releases/download/1.0.0/orbisRPC-setup.pkg": {
+      "title_id": "PORT00074",
+      "region": "ALL",
+      "name": "orbisRPC",
+      "version": "1.0.0",
+      "release": "2026-10-15",
+      "size": 10944512,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
     "https://github.com/Vld439/PS4Mount-PS4/releases/download/v0.7.4-fix/ps4mount-panel.pkg": {
-      "title_id": "PORT00035",
+      "title_id": "PORT00075",
       "region": "ALL",
       "name": "PS4Mount PS4",
       "version": "0.7.4-fix",
@@ -350,8 +750,18 @@
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
+    "https://github.com/Vld439/PS4Mount-PS4/releases/download/v0.7.4-beta/ps4mount-panel.pkg": {
+      "title_id": "PORT00076",
+      "region": "ALL",
+      "name": "PS4Mount PS4",
+      "version": "0.7.4-beta",
+      "release": "2026-10-28",
+      "size": 6619136,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
     "https://github.com/aether-reactor/ps4-pkg-sender/releases/download/v1.0.0/PS4.PKG.Installer.pkg": {
-      "title_id": "PORT00036",
+      "title_id": "PORT00077",
       "region": "ALL",
       "name": "ps4 pkg sender",
       "version": "1.0.0",
@@ -361,7 +771,7 @@
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
     "https://github.com/aidam1980/ps4-plugins-manager/releases/download/v2.02/plugins.manager.pkg": {
-      "title_id": "PORT00037",
+      "title_id": "PORT00078",
       "region": "ALL",
       "name": "ps4 plugins manager",
       "version": "2.02",
@@ -370,8 +780,28 @@
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
+    "https://github.com/aidam1980/ps4-plugins-manager/releases/download/v2.01/plugins.manager.pkg": {
+      "title_id": "PORT00079",
+      "region": "ALL",
+      "name": "ps4 plugins manager",
+      "version": "2.01",
+      "release": "2026-11-29",
+      "size": 7667712,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/aidam1980/ps4-plugins-manager/releases/download/2.00/plugins.manager.pkg": {
+      "title_id": "PORT00080",
+      "region": "ALL",
+      "name": "ps4 plugins manager",
+      "version": "2.00",
+      "release": "2026-11-26",
+      "size": 7667712,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
     "https://github.com/albertolicea00/DS4Health/releases/download/v01.07/IV0000-BREW00437_00-DS4HEALTH0000000-v01.07.pkg": {
-      "title_id": "PORT00038",
+      "title_id": "PORT00081",
       "region": "ALL",
       "name": "DS4Health",
       "version": "01.07",
@@ -380,8 +810,28 @@
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
+    "https://github.com/albertolicea00/DS4Health/releases/download/v01.06/IV0000-BREW00437_00-DS4HEALTH0000000-v01.06.pkg": {
+      "title_id": "PORT00082",
+      "region": "ALL",
+      "name": "DS4Health",
+      "version": "01.06",
+      "release": "2026-12-11",
+      "size": 9175040,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/albertolicea00/DS4Health/releases/download/v01.05/IV0000-BREW00437_00-DS4HEALTH0000000-v01.05.pkg": {
+      "title_id": "PORT00083",
+      "region": "ALL",
+      "name": "DS4Health",
+      "version": "01.05",
+      "release": "2026-12-11",
+      "size": 9175040,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
     "https://github.com/alechurri/2ship2harkinian-ps4/releases/download/v0.1.0/IV0000-TSHP00001_00-TWOSHIPHARKINIAN.pkg": {
-      "title_id": "PORT00039",
+      "title_id": "PORT00084",
       "region": "ALL",
       "name": "2ship2harkinian ps4",
       "version": "0.1.0",
@@ -391,7 +841,7 @@
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
     "https://github.com/alechurri/nx-on-orbis/releases/download/v0.1.0/nx-on-orbis-v0.1.0.pkg": {
-      "title_id": "PORT00040",
+      "title_id": "PORT00085",
       "region": "ALL",
       "name": "nx on orbis",
       "version": "0.1.0",
@@ -401,7 +851,7 @@
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
     "https://github.com/alechurri/shipofharkinian-ps4/releases/download/v0.2.0/IV0000-SOHP00001_00-SHIPOFHARKINIAN0.pkg": {
-      "title_id": "PORT00041",
+      "title_id": "PORT00086",
       "region": "ALL",
       "name": "shipofharkinian ps4",
       "version": "0.2.0",
@@ -410,8 +860,18 @@
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
+    "https://github.com/alechurri/shipofharkinian-ps4/releases/download/v0.1.0/IV0000-SOHP00001_00-SHIPOFHARKINIAN0.pkg": {
+      "title_id": "PORT00087",
+      "region": "ALL",
+      "name": "shipofharkinian ps4",
+      "version": "0.1.0",
+      "release": "2026-10-02",
+      "size": 46202880,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
     "https://github.com/arturofuentes1988/EmuSuNi/releases/download/v00.27/EmuSuNi-v00.27.pkg": {
-      "title_id": "PORT00042",
+      "title_id": "PORT00088",
       "region": "ALL",
       "name": "EmuSuNi",
       "version": "00.27",
@@ -421,7 +881,7 @@
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
     "https://github.com/asp11edgr/XCloud4/releases/download/v1.3.0-beta/XCloud4-1.3.0-beta-publico.pkg": {
-      "title_id": "PORT00043",
+      "title_id": "PORT00089",
       "region": "ALL",
       "name": "XCloud4",
       "version": "1.3.0-beta",
@@ -430,8 +890,28 @@
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
+    "https://github.com/asp11edgr/XCloud4/releases/download/lab-0.7.111/XCloud4-0.7.111-lab.pkg": {
+      "title_id": "PORT00090",
+      "region": "ALL",
+      "name": "XCloud4",
+      "version": "lab-0.7.111",
+      "release": "2026-11-09",
+      "size": 19857408,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/asp11edgr/XCloud4/releases/download/v1.2.1-beta/XCloud4-1.2.1-beta-publico.pkg": {
+      "title_id": "PORT00091",
+      "region": "ALL",
+      "name": "XCloud4",
+      "version": "1.2.1-beta",
+      "release": "2026-10-29",
+      "size": 16646144,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
     "https://github.com/ayka-667/SysDVRClient-PS4/releases/download/v1.2.0/IV0000-SDVR00001_00-SYSDVRPS4CLIENT0.pkg": {
-      "title_id": "PORT00044",
+      "title_id": "PORT00092",
       "region": "ALL",
       "name": "SysDVRClient PS4",
       "version": "1.2.0",
@@ -440,8 +920,28 @@
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
+    "https://github.com/ayka-667/SysDVRClient-PS4/releases/download/v1.1.0/IV0000-SDVR00001_00-SYSDVRPS4CLIENT0.pkg": {
+      "title_id": "PORT00093",
+      "region": "ALL",
+      "name": "SysDVRClient PS4",
+      "version": "1.1.0",
+      "release": "2026-10-26",
+      "size": 6619136,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/ayka-667/SysDVRClient-PS4/releases/download/v1.0.0/IV0000-SDVR00001_00-SYSDVRPS4CLIENT0.pkg": {
+      "title_id": "PORT00094",
+      "region": "ALL",
+      "name": "SysDVRClient PS4",
+      "version": "1.0.0",
+      "release": "2026-10-26",
+      "size": 6619136,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
     "https://github.com/bielstar123-source/stremio-ps4-nativo/releases/download/ps4/Stremio-PS4-0.5.0.pkg": {
-      "title_id": "PORT00045",
+      "title_id": "PORT00095",
       "region": "ALL",
       "name": "stremio ps4 nativo",
       "version": "ps4",
@@ -451,7 +951,7 @@
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
     "https://github.com/birth1mark/picoplay-ps4/releases/download/v1.01/picoplay-ps4.pkg": {
-      "title_id": "PORT00046",
+      "title_id": "PORT00096",
       "region": "ALL",
       "name": "picoplay ps4",
       "version": "1.01",
@@ -460,8 +960,18 @@
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
+    "https://github.com/birth1mark/picoplay-ps4/releases/download/v1.00/picoplay-ps4.pkg": {
+      "title_id": "PORT00097",
+      "region": "ALL",
+      "name": "picoplay ps4",
+      "version": "1.00",
+      "release": "2026-10-23",
+      "size": 6619136,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
     "https://github.com/bubbleyt702/7z-PS4/releases/download/v0.8/7z.v0.8.pkg": {
-      "title_id": "PORT00047",
+      "title_id": "PORT00098",
       "region": "ALL",
       "name": "7z PS4",
       "version": "0.8",
@@ -470,38 +980,58 @@
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
-    "https://github.com/bucanero/ArtemisPS3/releases/download/r6.4/ArtemisPS3-GUI.pkg": {
-      "title_id": "PORT00048",
+    "https://github.com/bubbleyt702/7z-PS4/releases/download/v0.7/7z.v0.7.pkg": {
+      "title_id": "PORT00099",
       "region": "ALL",
-      "name": "ArtemisPS3",
-      "version": "r6.4",
-      "release": "2025-02-23",
-      "size": 7219376,
+      "name": "7z PS4",
+      "version": "0.7",
+      "release": "2026-12-16",
+      "size": 6619136,
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
-    "https://github.com/bucanero/ansiview-ps3/releases/download/v0.5.0/ansiview-ps3.pkg": {
-      "title_id": "PORT00049",
+    "https://github.com/bubbleyt702/7z-PS4/releases/download/v0.6/7z.v0.6.pkg": {
+      "title_id": "PORT00100",
       "region": "ALL",
-      "name": "ansiview ps3",
-      "version": "0.5.0",
-      "release": "2020-05-16",
-      "size": 4356032,
+      "name": "7z PS4",
+      "version": "0.6",
+      "release": "2026-12-16",
+      "size": 6619136,
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
-    "https://github.com/bucanero/apollo-ps3/releases/download/v2.5.0/apollo-ps3.pkg": {
-      "title_id": "PORT00050",
+    "https://github.com/bucanero/PS4CheatsManager/releases/download/v1.2.2/IV0000-CHTM00777_00-PS4CHEATSMANAGER.pkg": {
+      "title_id": "PORT00101",
       "region": "ALL",
-      "name": "apollo ps3",
-      "version": "2.5.0",
-      "release": "2026-12-25",
-      "size": 6590080,
+      "name": "PS4CheatsManager",
+      "version": "1.2.2",
+      "release": "2024-06-15",
+      "size": 19202048,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/bucanero/PS4CheatsManager/releases/download/v1.2.0/IV0000-CHTM00777_00-PS4CHEATSMANAGER.pkg": {
+      "title_id": "PORT00102",
+      "region": "ALL",
+      "name": "PS4CheatsManager",
+      "version": "1.2.0",
+      "release": "2024-01-02",
+      "size": 18415616,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/bucanero/PS4CheatsManager/releases/download/v1.1.4/IV0000-GOLD00777_00-GOLDCHEATS000PS4.pkg": {
+      "title_id": "PORT00103",
+      "region": "ALL",
+      "name": "PS4CheatsManager",
+      "version": "1.1.4",
+      "release": "2023-09-22",
+      "size": 17563648,
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
     "https://github.com/bucanero/apollo-ps4/releases/download/v2.5.0/IV0000-APOL00004_00-APOLLO0000000PS4.pkg": {
-      "title_id": "PORT00051",
+      "title_id": "PORT00104",
       "region": "ALL",
       "name": "apollo ps4",
       "version": "2.5.0",
@@ -510,28 +1040,68 @@
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
-    "https://github.com/bucanero/heretic-hexen-ps3/releases/download/v1.0.0/hheretic.pkg": {
-      "title_id": "PORT00052",
+    "https://github.com/bucanero/apollo-ps4/releases/download/v2.4.0/IV0000-APOL00004_00-APOLLO0000000PS4.pkg": {
+      "title_id": "PORT00105",
       "region": "ALL",
-      "name": "heretic hexen ps3",
+      "name": "apollo ps4",
+      "version": "2.4.0",
+      "release": "2026-10-17",
+      "size": 22806528,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/bucanero/apollo-ps4/releases/download/v2.3.2/IV0000-APOL00004_00-APOLLO0000000PS4.pkg": {
+      "title_id": "PORT00106",
+      "region": "ALL",
+      "name": "apollo ps4",
+      "version": "2.3.2",
+      "release": "2026-04-26",
+      "size": 22675456,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/bucanero/heretic-hexen-ps3/releases/download/v1.0.0/hheretic.pkg": {
+      "title_id": "PORT00107",
+      "region": "ALL",
+      "name": "hheretic",
       "version": "1.0.0",
       "release": "2021-11-16",
       "size": 2961984,
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
-    "https://github.com/bucanero/pkgi-ps3/releases/download/v1.3.0/pkgi-ps3.pkg": {
-      "title_id": "PORT00053",
+    "https://github.com/bucanero/heretic-hexen-ps3/releases/download/v1.0.0/hhexen.pkg": {
+      "title_id": "PORT00108",
       "region": "ALL",
-      "name": "pkgi ps3",
-      "version": "1.3.0",
-      "release": "2025-12-20",
-      "size": 1709152,
+      "name": "hhexen",
+      "version": "1.0.0",
+      "release": "2021-11-16",
+      "size": 2643088,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/bucanero/heretic-hexen-ps3/releases/download/hermes/hheretic.pkg": {
+      "title_id": "PORT00109",
+      "region": "ALL",
+      "name": "hheretic",
+      "version": "hermes",
+      "release": "2021-11-15",
+      "size": 918736,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/bucanero/heretic-hexen-ps3/releases/download/hermes/hhexen.pkg": {
+      "title_id": "PORT00110",
+      "region": "ALL",
+      "name": "hhexen",
+      "version": "hermes",
+      "release": "2021-11-15",
+      "size": 1226992,
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
     "https://github.com/bucanero/ps3-advanced-toolset/releases/download/v1.0.1/frontend_menu.pkg": {
-      "title_id": "PORT00054",
+      "title_id": "PORT00111",
       "region": "ALL",
       "name": "ps3 advanced toolset",
       "version": "1.0.1",
@@ -540,28 +1110,38 @@
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
-    "https://github.com/bucanero/ps3loadx/releases/download/v1.2/ps3loadx.pkg": {
-      "title_id": "PORT00055",
+    "https://github.com/bucanero/ps3-advanced-toolset/releases/download/v1.0.0/frontend_menu.pkg": {
+      "title_id": "PORT00112",
       "region": "ALL",
-      "name": "ps3loadx",
-      "version": "1.2",
-      "release": "2020-08-03",
-      "size": 535392,
+      "name": "ps3 advanced toolset",
+      "version": "1.0.0",
+      "release": "2021-09-07",
+      "size": 4654944,
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
-    "https://github.com/carcaschoi/ps4-psn-enabler/releases/download/v1.0/PSN-Enabler.pkg": {
-      "title_id": "PORT00056",
+    "https://github.com/bucanero/ps4load/releases/download/v0.5.0/IV0000-LOAD00044_00-SDL2GLES20000000.pkg": {
+      "title_id": "PORT00113",
       "region": "ALL",
-      "name": "ps4 psn enabler",
-      "version": "1.0",
-      "release": "2021-02-14",
-      "size": 93847552,
+      "name": "ps4load",
+      "version": "0.5.0",
+      "release": "2022-05-14",
+      "size": 6619136,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/bucanero/ps4load/releases/download/v0.1.0/IV0000-LOAD00044_00-SDL2GLES20000000.pkg": {
+      "title_id": "PORT00114",
+      "region": "ALL",
+      "name": "ps4load",
+      "version": "0.1.0",
+      "release": "2022-05-10",
+      "size": 6619136,
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
     "https://github.com/davidglz659/PSXPloits-Store-PS4/releases/download/v1.0.3/PSXPloits-Store-v01.03.pkg": {
-      "title_id": "PORT00057",
+      "title_id": "PORT00115",
       "region": "ALL",
       "name": "PSXPloits Store PS4",
       "version": "1.0.3",
@@ -571,7 +1151,7 @@
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
     "https://github.com/diasurgical/DevilutionX/releases/download/1.5.5/devilutionx-ps4.pkg": {
-      "title_id": "PORT00058",
+      "title_id": "PORT00116",
       "region": "ALL",
       "name": "DevilutionX",
       "version": "1.5.5",
@@ -580,8 +1160,28 @@
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
+    "https://github.com/diasurgical/DevilutionX/releases/download/1.5.4/devilutionx-ps4.pkg": {
+      "title_id": "PORT00117",
+      "region": "ALL",
+      "name": "DevilutionX",
+      "version": "1.5.4",
+      "release": "2025-02-08",
+      "size": 14614528,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/diasurgical/DevilutionX/releases/download/1.5.3/devilutionx-ps4.pkg": {
+      "title_id": "PORT00118",
+      "region": "ALL",
+      "name": "DevilutionX",
+      "version": "1.5.3",
+      "release": "2024-08-31",
+      "size": 7274496,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
     "https://github.com/esga1124-sudo/Saeko-PS4-Port/releases/download/v1.0.0/SaekoPS4-Clean.pkg": {
-      "title_id": "PORT00059",
+      "title_id": "PORT00119",
       "region": "ALL",
       "name": "Saeko PS4 Port",
       "version": "1.0.0",
@@ -591,7 +1191,7 @@
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
     "https://github.com/ezecernadas/goldhen-plugin-manager/releases/download/v1.1.1/goldhen-plugin-manager-v1.1.1.pkg": {
-      "title_id": "PORT00060",
+      "title_id": "PORT00120",
       "region": "ALL",
       "name": "goldhen plugin manager",
       "version": "1.1.1",
@@ -600,8 +1200,28 @@
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
+    "https://github.com/ezecernadas/goldhen-plugin-manager/releases/download/v1.1.0/goldhen-plugin-manager-v1.1.0.pkg": {
+      "title_id": "PORT00121",
+      "region": "ALL",
+      "name": "goldhen plugin manager",
+      "version": "1.1.0",
+      "release": "2026-09-12",
+      "size": 7733248,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/ezecernadas/goldhen-plugin-manager/releases/download/v1.0.0/goldhen-plugin-manager-v1.0.0.pkg": {
+      "title_id": "PORT00122",
+      "region": "ALL",
+      "name": "goldhen plugin manager",
+      "version": "1.0.0",
+      "release": "2026-09-12",
+      "size": 7733248,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
     "https://github.com/fatzyk/nfsu2ps4/releases/download/release-1.1/NFSU2-PS4-1.1.pkg": {
-      "title_id": "PORT00061",
+      "title_id": "PORT00123",
       "region": "ALL",
       "name": "nfsu2ps4",
       "version": "release-1.1",
@@ -610,28 +1230,58 @@
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
-    "https://github.com/gen04177/freedoom-ps4/releases/download/freedoom-v1.5/IV0000-BGEN00041_00-FREEDOOM00000000.pkg": {
-      "title_id": "PORT00062",
+    "https://github.com/fatzyk/nfsu2ps4/releases/download/release/NFSU2-PS4.pkg": {
+      "title_id": "PORT00124",
       "region": "ALL",
-      "name": "freedoom ps4",
+      "name": "nfsu2ps4",
+      "version": "release",
+      "release": "2026-11-18",
+      "size": 64159744,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/gen04177/freedoom-ps4/releases/download/freedoom-v1.5/IV0000-BGEN00041_00-FREEDOOM00000000.pkg": {
+      "title_id": "PORT00125",
+      "region": "ALL",
+      "name": "IV0000 BGEN00041 00 FREEDOOM00000000",
       "version": "freedoom-v1.5",
       "release": "2026-07-31",
       "size": 40697856,
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
-    "https://github.com/giruai/mundocraft-ps4/releases/download/v0.3.20-beta1/MundoCraft-PS4-v0.3.20-beta1.pkg": {
-      "title_id": "PORT00063",
+    "https://github.com/gen04177/freedoom-ps4/releases/download/freedoom-v1.5/IV0000-BGEN00042_00-FREEDOOM00000000.pkg": {
+      "title_id": "PORT00126",
       "region": "ALL",
-      "name": "mundocraft ps4",
-      "version": "0.3.20-beta1",
-      "release": "2026-10-24",
-      "size": 106430464,
+      "name": "IV0000 BGEN00042 00 FREEDOOM00000000",
+      "version": "freedoom-v1.5",
+      "release": "2026-07-31",
+      "size": 41418752,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/gen04177/freedoom-ps4/releases/download/freedoom-v1.4/IV0000-BGEN00041_00-FREEDOOM00000000.pkg": {
+      "title_id": "PORT00127",
+      "region": "ALL",
+      "name": "IV0000 BGEN00041 00 FREEDOOM00000000",
+      "version": "freedoom-v1.4",
+      "release": "2026-04-26",
+      "size": 38010880,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/gen04177/freedoom-ps4/releases/download/freedoom-v1.4/IV0000-BGEN00042_00-FREEDOOM20000000.pkg": {
+      "title_id": "PORT00128",
+      "region": "ALL",
+      "name": "IV0000 BGEN00042 00 FREEDOOM20000000",
+      "version": "freedoom-v1.4",
+      "release": "2026-04-26",
+      "size": 38731776,
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
     "https://github.com/giruai/nexo-x4/releases/download/v0.2.2/Nexo-X4-v0.2.2-ps4.pkg": {
-      "title_id": "PORT00064",
+      "title_id": "PORT00129",
       "region": "ALL",
       "name": "nexo x4",
       "version": "0.2.2",
@@ -640,8 +1290,28 @@
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
+    "https://github.com/giruai/nexo-x4/releases/download/v0.1.10/Nexo-X4-v0.1.10-ps4.pkg": {
+      "title_id": "PORT00130",
+      "region": "ALL",
+      "name": "nexo x4",
+      "version": "0.1.10",
+      "release": "2026-10-23",
+      "size": 13565952,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/giruai/nexo-x4/releases/download/v0.1.9/Nexo-X4-v0.1.9-ps4.pkg": {
+      "title_id": "PORT00131",
+      "region": "ALL",
+      "name": "nexo x4",
+      "version": "0.1.9",
+      "release": "2026-10-23",
+      "size": 13565952,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
     "https://github.com/hairift/Eternal-Fight-PS4/releases/download/v0.1.0/IV0000-EFGT00001_00-ETERNALFIGHT0001.pkg": {
-      "title_id": "PORT00065",
+      "title_id": "PORT00132",
       "region": "ALL",
       "name": "Eternal Fight PS4",
       "version": "0.1.0",
@@ -650,8 +1320,18 @@
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
+    "https://github.com/i-snake-z/PS4-120Hz-Unlock/releases/download/v1.0.0/IV0000-HZCF00001_00-HZ120CFG00000000.pkg": {
+      "title_id": "PORT00133",
+      "region": "ALL",
+      "name": "PS4 120Hz Unlock",
+      "version": "1.0.0",
+      "release": "2026-12-26",
+      "size": 6619136,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
     "https://github.com/iHaiDeeZ/Conker-PS4/releases/download/v00.13/Conker-v00.13.pkg": {
-      "title_id": "PORT00066",
+      "title_id": "PORT00134",
       "region": "ALL",
       "name": "Conker PS4",
       "version": "00.13",
@@ -661,7 +1341,7 @@
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
     "https://github.com/iHaiDeeZ/Crema/releases/download/v03.30/Crema-v03.30.pkg": {
-      "title_id": "PORT00067",
+      "title_id": "PORT00135",
       "region": "ALL",
       "name": "Crema",
       "version": "03.30",
@@ -670,8 +1350,18 @@
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
+    "https://github.com/iHaiDeeZ/Crema/releases/download/v03.16/Crema-v03.16.pkg": {
+      "title_id": "PORT00136",
+      "region": "ALL",
+      "name": "Crema",
+      "version": "03.16",
+      "release": "2026-10-19",
+      "size": 101842944,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
     "https://github.com/iHaiDeeZ/DolphinPS4/releases/download/v04.20/DolphinPS4-v04.20.pkg": {
-      "title_id": "PORT00068",
+      "title_id": "PORT00137",
       "region": "ALL",
       "name": "DolphinPS4",
       "version": "04.20",
@@ -680,8 +1370,28 @@
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
+    "https://github.com/iHaiDeeZ/DolphinPS4/releases/download/v04.19/DolphinPS4-v04.19.pkg": {
+      "title_id": "PORT00138",
+      "region": "ALL",
+      "name": "DolphinPS4",
+      "version": "04.19",
+      "release": "2026-10-25",
+      "size": 206831616,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/iHaiDeeZ/DolphinPS4/releases/download/v04.18/DolphinPS4-v04.18.pkg": {
+      "title_id": "PORT00139",
+      "region": "ALL",
+      "name": "DolphinPS4",
+      "version": "04.18",
+      "release": "2026-10-24",
+      "size": 206831616,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
     "https://github.com/iHaiDeeZ/G-Diffuser-PS4/releases/download/Release/G-Diffuser-PS4-v01.20.pkg": {
-      "title_id": "PORT00069",
+      "title_id": "PORT00140",
       "region": "ALL",
       "name": "G Diffuser PS4",
       "version": "Release",
@@ -691,7 +1401,7 @@
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
     "https://github.com/iHaiDeeZ/HENkaku-PS4/releases/download/v1.17/HENkaku-v01.17.pkg": {
-      "title_id": "PORT00070",
+      "title_id": "PORT00141",
       "region": "ALL",
       "name": "HENkaku PS4",
       "version": "1.17",
@@ -700,8 +1410,28 @@
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
+    "https://github.com/iHaiDeeZ/HENkaku-PS4/releases/download/v1.14/HENkaku-v01.14.pkg": {
+      "title_id": "PORT00142",
+      "region": "ALL",
+      "name": "HENkaku PS4",
+      "version": "1.14",
+      "release": "2026-10-29",
+      "size": 69074944,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/iHaiDeeZ/HENkaku-PS4/releases/download/v1.13/HENkaku-v01.13.pkg": {
+      "title_id": "PORT00143",
+      "region": "ALL",
+      "name": "HENkaku PS4",
+      "version": "1.13",
+      "release": "2026-10-25",
+      "size": 68091904,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
     "https://github.com/iHaiDeeZ/HappyWheels-PS4/releases/download/v00.07/HappyWheels-v00.07.pkg": {
-      "title_id": "PORT00071",
+      "title_id": "PORT00144",
       "region": "ALL",
       "name": "HappyWheels PS4",
       "version": "00.07",
@@ -711,7 +1441,7 @@
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
     "https://github.com/iHaiDeeZ/KBM-PS4/releases/download/v00.10/KBM-PS4-v00.10.pkg": {
-      "title_id": "PORT00072",
+      "title_id": "PORT00145",
       "region": "ALL",
       "name": "KBM PS4",
       "version": "00.10",
@@ -721,7 +1451,7 @@
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
     "https://github.com/iHaiDeeZ/M33/releases/download/1.19/M33-v1.19.pkg": {
-      "title_id": "PORT00073",
+      "title_id": "PORT00146",
       "region": "ALL",
       "name": "M33",
       "version": "1.19",
@@ -730,8 +1460,28 @@
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
+    "https://github.com/iHaiDeeZ/M33/releases/download/1.18/M33-v1.18.pkg": {
+      "title_id": "PORT00147",
+      "region": "ALL",
+      "name": "M33",
+      "version": "1.18",
+      "release": "2026-11-05",
+      "size": 112132096,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/iHaiDeeZ/M33/releases/download/1.04/M33-v1.04.pkg": {
+      "title_id": "PORT00148",
+      "region": "ALL",
+      "name": "M33",
+      "version": "1.04",
+      "release": "2026-10-20",
+      "size": 112001024,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
     "https://github.com/iHaiDeeZ/OpenNOW-PS4/releases/download/v01.01/OpenNOW-PS4-v01.01.pkg": {
-      "title_id": "PORT00074",
+      "title_id": "PORT00149",
       "region": "ALL",
       "name": "OpenNOW PS4",
       "version": "01.01",
@@ -740,8 +1490,18 @@
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
+    "https://github.com/iHaiDeeZ/OpenNOW-PS4/releases/download/v01.00/OpenNOW-PS4-v01.00.pkg": {
+      "title_id": "PORT00150",
+      "region": "ALL",
+      "name": "OpenNOW PS4",
+      "version": "01.00",
+      "release": "2026-12-01",
+      "size": 45088768,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
     "https://github.com/iHaiDeeZ/OrbisWeb/releases/download/v1.10/OrbisWeb-v01.10.pkg": {
-      "title_id": "PORT00075",
+      "title_id": "PORT00151",
       "region": "ALL",
       "name": "OrbisWeb",
       "version": "1.10",
@@ -750,8 +1510,28 @@
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
+    "https://github.com/iHaiDeeZ/OrbisWeb/releases/download/v1.07/OrbisWeb-v01.07.pkg": {
+      "title_id": "PORT00152",
+      "region": "ALL",
+      "name": "OrbisWeb",
+      "version": "1.07",
+      "release": "2026-12-02",
+      "size": 660340736,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/iHaiDeeZ/OrbisWeb/releases/download/v1.02/OrbisWeb-v01.02.pkg": {
+      "title_id": "PORT00153",
+      "region": "ALL",
+      "name": "OrbisWeb",
+      "version": "1.02",
+      "release": "2026-11-30",
+      "size": 660340736,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
     "https://github.com/iHaiDeeZ/PurblePlace-PS4/releases/download/v00.07/PurblePlace-iHaiDeeZ-v00.07.pkg": {
-      "title_id": "PORT00076",
+      "title_id": "PORT00154",
       "region": "ALL",
       "name": "PurblePlace PS4",
       "version": "00.07",
@@ -760,8 +1540,18 @@
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
+    "https://github.com/iHaiDeeZ/PurblePlace-PS4/releases/download/v00.06/PurblePlace-iHaiDeeZ-v00.06.pkg": {
+      "title_id": "PORT00155",
+      "region": "ALL",
+      "name": "PurblePlace PS4",
+      "version": "00.06",
+      "release": "2026-11-14",
+      "size": 57606144,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
     "https://github.com/iHaiDeeZ/RB2-PS4/releases/download/v00.07/RB2-v00.07.pkg": {
-      "title_id": "PORT00077",
+      "title_id": "PORT00156",
       "region": "ALL",
       "name": "RB2 PS4",
       "version": "00.07",
@@ -771,7 +1561,7 @@
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
     "https://github.com/iHaiDeeZ/Resonance/releases/download/v01.41/Resonance-v01.41.pkg": {
-      "title_id": "PORT00078",
+      "title_id": "PORT00157",
       "region": "ALL",
       "name": "Resonance",
       "version": "01.41",
@@ -780,8 +1570,28 @@
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
+    "https://github.com/iHaiDeeZ/Resonance/releases/download/v01.40/Resonance-v01.40.pkg": {
+      "title_id": "PORT00158",
+      "region": "ALL",
+      "name": "Resonance",
+      "version": "01.40",
+      "release": "2026-10-20",
+      "size": 55443456,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/iHaiDeeZ/Resonance/releases/download/v01.39/Resonance-v01.39.pkg": {
+      "title_id": "PORT00159",
+      "region": "ALL",
+      "name": "Resonance",
+      "version": "01.39",
+      "release": "2026-10-18",
+      "size": 55443456,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
     "https://github.com/iHaiDeeZ/SRB2-PS4/releases/download/v01.04/SRB2-PS4-v01.04.pkg": {
-      "title_id": "PORT00079",
+      "title_id": "PORT00160",
       "region": "ALL",
       "name": "SRB2 PS4",
       "version": "01.04",
@@ -790,8 +1600,18 @@
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
+    "https://github.com/iHaiDeeZ/SRB2-PS4/releases/download/v01.02/SRB2-PS4-v01.02.pkg": {
+      "title_id": "PORT00161",
+      "region": "ALL",
+      "name": "SRB2 PS4",
+      "version": "01.02",
+      "release": "2026-10-10",
+      "size": 183631872,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
     "https://github.com/iHaiDeeZ/Skylanders-PS4/releases/download/v00.23/Skylanders-SSA-v00.23.pkg": {
-      "title_id": "PORT00080",
+      "title_id": "PORT00162",
       "region": "ALL",
       "name": "Skylanders PS4",
       "version": "00.23",
@@ -801,7 +1621,7 @@
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
     "https://github.com/iHaiDeeZ/SpaceCadetPinball-PS4/releases/download/v1.00/SpaceCadetPinball-iHaiDeeZ-v01.00.pkg": {
-      "title_id": "PORT00081",
+      "title_id": "PORT00163",
       "region": "ALL",
       "name": "SpaceCadetPinball PS4",
       "version": "1.00",
@@ -811,7 +1631,7 @@
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
     "https://github.com/iHaiDeeZ/Vigilante-8-Arcade-PS4/releases/download/v00.11/V8A-v00.11.pkg": {
-      "title_id": "PORT00082",
+      "title_id": "PORT00164",
       "region": "ALL",
       "name": "Vigilante 8 Arcade PS4",
       "version": "00.11",
@@ -820,8 +1640,18 @@
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
+    "https://github.com/iHaiDeeZ/Vigilante-8-Arcade-PS4/releases/download/v00.10/V8A-v00.10.pkg": {
+      "title_id": "PORT00165",
+      "region": "ALL",
+      "name": "Vigilante 8 Arcade PS4",
+      "version": "00.10",
+      "release": "2026-11-25",
+      "size": 226689024,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
     "https://github.com/iHaiDeeZ/WinePS4/releases/download/v01.61/WinePS4-v01.61.pkg": {
-      "title_id": "PORT00083",
+      "title_id": "PORT00166",
       "region": "ALL",
       "name": "WinePS4",
       "version": "01.61",
@@ -830,18 +1660,48 @@
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
-    "https://github.com/iHaiDeeZ/love-ps4/releases/download/v11.4-ps4.1/IV0000-LOVE00000_00-LOVE000000000000.pkg": {
-      "title_id": "PORT00084",
+    "https://github.com/iHaiDeeZ/WinePS4/releases/download/v01.51/WinePS4-v01.51.pkg": {
+      "title_id": "PORT00167",
       "region": "ALL",
-      "name": "love ps4",
+      "name": "WinePS4",
+      "version": "01.51",
+      "release": "2026-12-20",
+      "size": 2065760256,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/iHaiDeeZ/WinePS4/releases/download/v01.31/WinePS4-v01.31.pkg": {
+      "title_id": "PORT00168",
+      "region": "ALL",
+      "name": "WinePS4",
+      "version": "01.31",
+      "release": "2026-12-09",
+      "size": 2063073280,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/iHaiDeeZ/love-ps4/releases/download/v11.4-ps4.1/IV0000-LOVE00000_00-LOVE000000000000.pkg": {
+      "title_id": "PORT00169",
+      "region": "ALL",
+      "name": "IV0000 LOVE00000 00 LOVE000000000000",
       "version": "11.4-ps4.1",
       "release": "2026-09-26",
       "size": 13434880,
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
+    "https://github.com/iHaiDeeZ/love-ps4/releases/download/v11.4-ps4.1/IV0000-LOVE00001_00-LOVETEST00000000.pkg": {
+      "title_id": "PORT00170",
+      "region": "ALL",
+      "name": "IV0000 LOVE00001 00 LOVETEST00000000",
+      "version": "11.4-ps4.1",
+      "release": "2026-09-26",
+      "size": 13500416,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
     "https://github.com/iHaiDeeZ/mari0-ps4/releases/download/v1.6-ps4.1/IV0000-MARI00006_00-MARI000000000000.pkg": {
-      "title_id": "PORT00085",
+      "title_id": "PORT00171",
       "region": "ALL",
       "name": "mari0 ps4",
       "version": "1.6-ps4.1",
@@ -851,7 +1711,7 @@
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
     "https://github.com/iHaiDeeZ/rcps3/releases/download/v03.07/rpcs3-v03.07.pkg": {
-      "title_id": "PORT00086",
+      "title_id": "PORT00172",
       "region": "ALL",
       "name": "rcps3",
       "version": "03.07",
@@ -861,7 +1721,7 @@
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
     "https://github.com/iHaiDeeZ/shattered-pixel-dungeon-ps4/releases/download/v01.03/ShatteredPixelDungeon-v01.03.pkg": {
-      "title_id": "PORT00087",
+      "title_id": "PORT00173",
       "region": "ALL",
       "name": "shattered pixel dungeon ps4",
       "version": "01.03",
@@ -871,7 +1731,7 @@
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
     "https://github.com/iHaiDeeZ/xemu-ps4/releases/download/v00.27/xemu-ps4-v00.27.pkg": {
-      "title_id": "PORT00088",
+      "title_id": "PORT00174",
       "region": "ALL",
       "name": "xemu ps4",
       "version": "00.27",
@@ -880,28 +1740,8 @@
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
-    "https://github.com/igi4474/mkxp-z-ps4/releases/download/v0.2.0-alpha/mkxp-z-ps4-v0.2.0-alpha.pkg": {
-      "title_id": "PORT00089",
-      "region": "ALL",
-      "name": "mkxp z ps4",
-      "version": "0.2.0-alpha",
-      "release": "2026-12-08",
-      "size": 26017792,
-      "min_fw": "5.05",
-      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
-    },
-    "https://github.com/igi4474/mvmz-ps4/releases/download/v0.1.0-alpha/mvmz-ps4-v0.1.0-alpha.pkg": {
-      "title_id": "PORT00090",
-      "region": "ALL",
-      "name": "mvmz ps4",
-      "version": "0.1.0-alpha",
-      "release": "2026-12-14",
-      "size": 66781184,
-      "min_fw": "5.05",
-      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
-    },
     "https://github.com/ignavicxd/Portal2-PS4/releases/download/v0.1.0/Portal2-PS4.pkg": {
-      "title_id": "PORT00091",
+      "title_id": "PORT00175",
       "region": "ALL",
       "name": "Portal2 PS4",
       "version": "0.1.0",
@@ -911,7 +1751,7 @@
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
     "https://github.com/indrasundanese/PS4-Plugins-Manager/releases/download/v1.03/Plugins_Manager_v1.03.pkg": {
-      "title_id": "PORT00092",
+      "title_id": "PORT00176",
       "region": "ALL",
       "name": "PS4 Plugins Manager",
       "version": "1.03",
@@ -920,18 +1760,28 @@
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
-    "https://github.com/jaymaking765/LunaPulse-PS4/releases/download/latest/LunaPulse.pkg": {
-      "title_id": "PORT00093",
+    "https://github.com/indrasundanese/PS4-Plugins-Manager/releases/download/v1.02/Plugins_Manager_v1.02.pkg": {
+      "title_id": "PORT00177",
       "region": "ALL",
-      "name": "LunaPulse PS4",
-      "version": "latest",
-      "release": "2026-12-24",
-      "size": 6619136,
+      "name": "PS4 Plugins Manager",
+      "version": "1.02",
+      "release": "2026-11-16",
+      "size": 9240576,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/indrasundanese/PS4-Plugins-Manager/releases/download/v1.01/Plugins_Manager_v1.01.pkg": {
+      "title_id": "PORT00178",
+      "region": "ALL",
+      "name": "PS4 Plugins Manager",
+      "version": "1.01",
+      "release": "2026-11-14",
+      "size": 9240576,
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
     "https://github.com/joaopradott-spec/TPSLauncher/releases/download/v02.10/TPSLauncher-02.10.pkg": {
-      "title_id": "PORT00094",
+      "title_id": "PORT00179",
       "region": "ALL",
       "name": "TPSLauncher",
       "version": "02.10",
@@ -940,8 +1790,28 @@
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
+    "https://github.com/joaopradott-spec/TPSLauncher/releases/download/v02.06/TPSLauncher-02.06.pkg": {
+      "title_id": "PORT00180",
+      "region": "ALL",
+      "name": "TPSLauncher",
+      "version": "02.06",
+      "release": "2026-12-02",
+      "size": 726204416,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/joaopradott-spec/TPSLauncher/releases/download/v01.89/TPSLauncher-01.89.pkg": {
+      "title_id": "PORT00181",
+      "region": "ALL",
+      "name": "TPSLauncher",
+      "version": "01.89",
+      "release": "2026-12-01",
+      "size": 705822720,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
     "https://github.com/jonatan-dev-br/js-launcher/releases/download/v3.07/JSLauncher_3.07.pkg": {
-      "title_id": "PORT00095",
+      "title_id": "PORT00182",
       "region": "ALL",
       "name": "js launcher",
       "version": "3.07",
@@ -950,8 +1820,28 @@
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
+    "https://github.com/jonatan-dev-br/js-launcher/releases/download/v3.06/JSLauncher_3.06.pkg": {
+      "title_id": "PORT00183",
+      "region": "ALL",
+      "name": "js launcher",
+      "version": "3.06",
+      "release": "2026-12-14",
+      "size": 7143424,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/jonatan-dev-br/js-launcher/releases/download/v3.05/JSLauncher_3.05.pkg": {
+      "title_id": "PORT00184",
+      "region": "ALL",
+      "name": "js launcher",
+      "version": "3.05",
+      "release": "2026-12-14",
+      "size": 7143424,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
     "https://github.com/kazunull/JuiceBox/releases/download/v1.04/JuiceBox-1.04.pkg": {
-      "title_id": "PORT00096",
+      "title_id": "PORT00185",
       "region": "ALL",
       "name": "JuiceBox",
       "version": "1.04",
@@ -960,18 +1850,28 @@
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
-    "https://github.com/kelvinries/PS4-Download-Manager/releases/download/v0.16.60/PS4DM-0.16.60.pkg": {
-      "title_id": "PORT00097",
+    "https://github.com/kazunull/JuiceBox/releases/download/v1.03/JuiceBox-1.03.pkg": {
+      "title_id": "PORT00186",
       "region": "ALL",
-      "name": "PS4 Download Manager",
-      "version": "0.16.60",
-      "release": "2026-12-25",
-      "size": 13697024,
+      "name": "JuiceBox",
+      "version": "1.03",
+      "release": "2026-12-22",
+      "size": 22609920,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/kazunull/JuiceBox/releases/download/v1.01/JuiceBox-1.01.pkg": {
+      "title_id": "PORT00187",
+      "region": "ALL",
+      "name": "JuiceBox",
+      "version": "1.01",
+      "release": "2026-12-17",
+      "size": 22282240,
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
     "https://github.com/kirkoflac/reVC-PS4/releases/download/v1.0/IV0000-REVC00001_00-REVCPS4000000000.pkg": {
-      "title_id": "PORT00098",
+      "title_id": "PORT00188",
       "region": "ALL",
       "name": "reVC PS4",
       "version": "1.0",
@@ -980,18 +1880,8 @@
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
-    "https://github.com/laroping/ps4hub/releases/download/v1.29/ps4hub.pkg": {
-      "title_id": "PORT00099",
-      "region": "ALL",
-      "name": "ps4hub",
-      "version": "1.29",
-      "release": "2026-11-25",
-      "size": 18677760,
-      "min_fw": "5.05",
-      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
-    },
     "https://github.com/lastrowcritic/null-store-ps4/releases/download/v1.1.0/NULL_store-PS4-1.1.pkg": {
-      "title_id": "PORT00100",
+      "title_id": "PORT00189",
       "region": "ALL",
       "name": "null store ps4",
       "version": "1.1.0",
@@ -1000,8 +1890,28 @@
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
+    "https://github.com/lastrowcritic/null-store-ps4/releases/download/v1.0.0/NULL_store-Background-Service-1.0.pkg": {
+      "title_id": "PORT00190",
+      "region": "ALL",
+      "name": "NULL store Background Service 1.0",
+      "version": "1.0.0",
+      "release": "2026-11-16",
+      "size": 6619136,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/lastrowcritic/null-store-ps4/releases/download/v1.0.0/NULL_store-PS4-1.0.pkg": {
+      "title_id": "PORT00191",
+      "region": "ALL",
+      "name": "NULL store PS4 1.0",
+      "version": "1.0.0",
+      "release": "2026-11-16",
+      "size": 149291008,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
     "https://github.com/marcussacana/PS4-OpenOrbis-Mono/releases/download/2.0/IV0000-MONO00001_00-MONOSAMPLE000000.pkg": {
-      "title_id": "PORT00101",
+      "title_id": "PORT00192",
       "region": "ALL",
       "name": "PS4 OpenOrbis Mono",
       "version": "2.0",
@@ -1010,8 +1920,28 @@
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
+    "https://github.com/marcussacana/PS4-OpenOrbis-Mono/releases/download/1.1/IV0000-MONO00001_00-MONOSAMPLE000000.pkg": {
+      "title_id": "PORT00193",
+      "region": "ALL",
+      "name": "PS4 OpenOrbis Mono",
+      "version": "1.1",
+      "release": "2022-08-10",
+      "size": 47644672,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/marcussacana/PS4-OpenOrbis-Mono/releases/download/1.0/IV0000-MONO00001_00-MONOSAMPLE000000.pkg": {
+      "title_id": "PORT00194",
+      "region": "ALL",
+      "name": "PS4 OpenOrbis Mono",
+      "version": "1.0",
+      "release": "2022-08-08",
+      "size": 47448064,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
     "https://github.com/markabrazuk336-maker/PodexDOOM/releases/download/v1.0/PodexDOOM.pkg": {
-      "title_id": "PORT00102",
+      "title_id": "PORT00195",
       "region": "ALL",
       "name": "PodexDOOM",
       "version": "1.0",
@@ -1021,7 +1951,7 @@
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
     "https://github.com/metisnc/GHClassic-PS4/releases/download/ps4-v1.1/GHClassic-PS4-v1.1.pkg": {
-      "title_id": "PORT00103",
+      "title_id": "PORT00196",
       "region": "ALL",
       "name": "GHClassic PS4",
       "version": "ps4-v1.1",
@@ -1030,8 +1960,18 @@
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
+    "https://github.com/metisnc/GHClassic-PS4/releases/download/ps4-v1.0/GHClassic-PS4-v1.0.pkg": {
+      "title_id": "PORT00197",
+      "region": "ALL",
+      "name": "GHClassic PS4",
+      "version": "ps4-v1.0",
+      "release": "2026-11-29",
+      "size": 154533888,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
     "https://github.com/narezy/UMG/releases/download/v0.1.1/umg-0.1.1-ps4.pkg": {
-      "title_id": "PORT00104",
+      "title_id": "PORT00198",
       "region": "ALL",
       "name": "UMG",
       "version": "0.1.1",
@@ -1040,8 +1980,18 @@
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
+    "https://github.com/narezy/UMG/releases/download/v0.1/umg-0.1-ps4.pkg": {
+      "title_id": "PORT00199",
+      "region": "ALL",
+      "name": "UMG",
+      "version": "0.1",
+      "release": "2026-12-10",
+      "size": 6619136,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
     "https://github.com/neiove/Sm64coopdx-ps4/releases/download/1.0.0/IV0000-SMCD00001_00-SM64COOPDXPS4000.pkg": {
-      "title_id": "PORT00105",
+      "title_id": "PORT00200",
       "region": "ALL",
       "name": "Sm64coopdx ps4",
       "version": "1.0.0",
@@ -1051,7 +2001,7 @@
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
     "https://github.com/neiove/Sonic-4-Recompiled-ps4/releases/download/0.54/IV0000-SONC00004_00-SONIC4EP1RECOMP0.pkg": {
-      "title_id": "PORT00106",
+      "title_id": "PORT00201",
       "region": "ALL",
       "name": "Sonic 4 Recompiled ps4",
       "version": "0.54",
@@ -1060,8 +2010,18 @@
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
+    "https://github.com/neiove/Sonic-4-Recompiled-ps4/releases/download/0.53/IV0000-SONC00004_00-SONIC4EP1RECOMP0.pkg": {
+      "title_id": "PORT00202",
+      "region": "ALL",
+      "name": "Sonic 4 Recompiled ps4",
+      "version": "0.53",
+      "release": "2026-11-24",
+      "size": 81330176,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
     "https://github.com/neiove/Sonic-Unleashed-Recompiled-Ps4/releases/download/1.0.4/Unleashed-Recomp-1.04.pkg": {
-      "title_id": "PORT00107",
+      "title_id": "PORT00203",
       "region": "ALL",
       "name": "Sonic Unleashed Recompiled Ps4",
       "version": "1.0.4",
@@ -1070,18 +2030,78 @@
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
-    "https://github.com/noan511ee-dot/PBOX-PS4/releases/download/v2.55.0/PBOX-NOW.pkg": {
-      "title_id": "PORT00108",
+    "https://github.com/neiove/Sonic-Unleashed-Recompiled-Ps4/releases/download/v0.84/Unleashed-Recomp.pkg": {
+      "title_id": "PORT00204",
       "region": "ALL",
-      "name": "PBOX PS4",
+      "name": "Sonic Unleashed Recompiled Ps4",
+      "version": "0.84",
+      "release": "2026-11-02",
+      "size": 103546880,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/noan511ee-dot/PBOX-PS4/releases/download/v2.55.0/PBOX-NOW.pkg": {
+      "title_id": "PORT00205",
+      "region": "ALL",
+      "name": "PBOX NOW",
       "version": "2.55.0",
       "release": "2026-12-15",
       "size": 86835200,
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
+    "https://github.com/noan511ee-dot/PBOX-PS4/releases/download/v2.55.0/PBOX-PS4-v2.55.0.pkg": {
+      "title_id": "PORT00206",
+      "region": "ALL",
+      "name": "PBOX PS4 v2.55.0",
+      "version": "2.55.0",
+      "release": "2026-12-15",
+      "size": 39649280,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/noan511ee-dot/PBOX-PS4/releases/download/v2.0.0/PBOX-NOW.pkg": {
+      "title_id": "PORT00207",
+      "region": "ALL",
+      "name": "PBOX NOW",
+      "version": "2.0.0",
+      "release": "2026-12-11",
+      "size": 86835200,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/noan511ee-dot/PBOX-PS4/releases/download/v2.0.0/PBOX-PS4-v2.0.0.pkg": {
+      "title_id": "PORT00208",
+      "region": "ALL",
+      "name": "PBOX PS4 v2.0.0",
+      "version": "2.0.0",
+      "release": "2026-12-11",
+      "size": 39649280,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/noan511ee-dot/PBOX-PS4/releases/download/v1.6.9/PBOX-NOW-v01.00.pkg": {
+      "title_id": "PORT00209",
+      "region": "ALL",
+      "name": "PBOX NOW v01.00",
+      "version": "1.6.9",
+      "release": "2026-12-08",
+      "size": 90505216,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/noan511ee-dot/PBOX-PS4/releases/download/v1.6.9/PBOX-PS4-v1.6.9.pkg": {
+      "title_id": "PORT00210",
+      "region": "ALL",
+      "name": "PBOX PS4 v1.6.9",
+      "version": "1.6.9",
+      "release": "2026-12-08",
+      "size": 39649280,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
     "https://github.com/pandaprojectapp/panda-ps4-hub/releases/download/v3.0.7/PandaPS4Hub-3.0.7.pkg": {
-      "title_id": "PORT00109",
+      "title_id": "PORT00211",
       "region": "ALL",
       "name": "panda ps4 hub",
       "version": "3.0.7",
@@ -1090,8 +2110,28 @@
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
+    "https://github.com/pandaprojectapp/panda-ps4-hub/releases/download/v3.0.6/PandaPS4Hub-3.0.6.pkg": {
+      "title_id": "PORT00212",
+      "region": "ALL",
+      "name": "panda ps4 hub",
+      "version": "3.0.6",
+      "release": "2026-12-11",
+      "size": 8323072,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/pandaprojectapp/panda-ps4-hub/releases/download/v3.0.5/PandaPS4Hub-3.0.5.pkg": {
+      "title_id": "PORT00213",
+      "region": "ALL",
+      "name": "panda ps4 hub",
+      "version": "3.0.5",
+      "release": "2026-12-11",
+      "size": 8323072,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
     "https://github.com/pedrocrs/ps4gallery/releases/download/v1.09/IV0000-BREW04504_00-PS4GALLERY000000.pkg": {
-      "title_id": "PORT00110",
+      "title_id": "PORT00214",
       "region": "ALL",
       "name": "ps4gallery",
       "version": "1.09",
@@ -1100,8 +2140,18 @@
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
+    "https://github.com/pedrocrs/ps4gallery/releases/download/v1.08/IV0000-BREW04504_00-PS4GALLERY000000.pkg": {
+      "title_id": "PORT00215",
+      "region": "ALL",
+      "name": "ps4gallery",
+      "version": "1.08",
+      "release": "2026-12-07",
+      "size": 6619136,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
     "https://github.com/plastikman/gta4-ps4/releases/download/v0.0.1/GTA4-PS4-v0.0.1.pkg": {
-      "title_id": "PORT00111",
+      "title_id": "PORT00216",
       "region": "ALL",
       "name": "gta4 ps4",
       "version": "0.0.1",
@@ -1111,7 +2161,7 @@
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
     "https://github.com/sausage88/CSS-PS4/releases/download/v14.37/SourceEngCSS.pkg": {
-      "title_id": "PORT00112",
+      "title_id": "PORT00217",
       "region": "ALL",
       "name": "CSS PS4",
       "version": "14.37",
@@ -1120,8 +2170,28 @@
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
+    "https://github.com/sausage88/CSS-PS4/releases/download/v14.26/SourceEngCSS.pkg": {
+      "title_id": "PORT00218",
+      "region": "ALL",
+      "name": "CSS PS4",
+      "version": "14.26",
+      "release": "2026-11-06",
+      "size": 357433344,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/sausage88/CSS-PS4/releases/download/v14.24/SourceEngCSS.pkg": {
+      "title_id": "PORT00219",
+      "region": "ALL",
+      "name": "CSS PS4",
+      "version": "14.24",
+      "release": "2026-11-05",
+      "size": 357433344,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
     "https://github.com/sausage88/OrangeBox-PS4/releases/download/v14.40/OrangeBoxSP.pkg": {
-      "title_id": "PORT00113",
+      "title_id": "PORT00220",
       "region": "ALL",
       "name": "OrangeBox PS4",
       "version": "14.40",
@@ -1130,18 +2200,28 @@
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
-    "https://github.com/sedsujim/PSCordia/releases/download/v1.5.5/PSCordia-DAVE.pkg": {
-      "title_id": "PORT00114",
+    "https://github.com/sausage88/OrangeBox-PS4/releases/download/v14.26/OrangeBoxSP.pkg": {
+      "title_id": "PORT00221",
       "region": "ALL",
-      "name": "PSCordia",
-      "version": "1.5.5",
-      "release": "2026-12-25",
-      "size": 40501248,
+      "name": "OrangeBox PS4",
+      "version": "14.26",
+      "release": "2026-11-06",
+      "size": 353370112,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/sausage88/OrangeBox-PS4/releases/download/v14.24/OrangeBoxSP.pkg": {
+      "title_id": "PORT00222",
+      "region": "ALL",
+      "name": "OrangeBox PS4",
+      "version": "14.24",
+      "release": "2026-11-05",
+      "size": 353370112,
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
     "https://github.com/shun1582/overdrive-ps4/releases/download/v0.9.26-alpha/Overdrive-Store-0.9.26-public.pkg": {
-      "title_id": "PORT00115",
+      "title_id": "PORT00223",
       "region": "ALL",
       "name": "overdrive ps4",
       "version": "0.9.26-alpha",
@@ -1150,8 +2230,28 @@
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
+    "https://github.com/shun1582/overdrive-ps4/releases/download/v0.9.19-alpha/Overdrive-Store-0.9.19-public.pkg": {
+      "title_id": "PORT00224",
+      "region": "ALL",
+      "name": "overdrive ps4",
+      "version": "0.9.19-alpha",
+      "release": "2026-12-17",
+      "size": 19857408,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/shun1582/overdrive-ps4/releases/download/v0.9.17-alpha/Overdrive-Store-0.9.17-public.pkg": {
+      "title_id": "PORT00225",
+      "region": "ALL",
+      "name": "overdrive ps4",
+      "version": "0.9.17-alpha",
+      "release": "2026-12-15",
+      "size": 19791872,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
     "https://github.com/sleirsgoevy/ps4-hamachi/releases/download/v0.2.3/IV0000-BREW00179_00-LOGMEINHAMACHI00.pkg": {
-      "title_id": "PORT00116",
+      "title_id": "PORT00226",
       "region": "ALL",
       "name": "ps4 hamachi",
       "version": "0.2.3",
@@ -1160,28 +2260,48 @@
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
-    "https://github.com/sunnier111/Angry-Birds-Epic-PS4-PORT/releases/download/setup-01.03-game-01.02/AngryBirdsEpic-PS4-Game.pkg": {
-      "title_id": "PORT00117",
+    "https://github.com/sleirsgoevy/ps4-hamachi/releases/download/v0.2.2/IV0000-BREW00179_00-LOGMEINHAMACHI00.pkg": {
+      "title_id": "PORT00227",
       "region": "ALL",
-      "name": "Angry Birds Epic PS4 PORT",
+      "name": "ps4 hamachi",
+      "version": "0.2.2",
+      "release": "2022-02-03",
+      "size": 7798784,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/sleirsgoevy/ps4-hamachi/releases/download/v0.2.1/IV0000-BREW00179_00-LOGMEINHAMACHI00.pkg": {
+      "title_id": "PORT00228",
+      "region": "ALL",
+      "name": "ps4 hamachi",
+      "version": "0.2.1",
+      "release": "2021-12-26",
+      "size": 7798784,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/sunnier111/Angry-Birds-Epic-PS4-PORT/releases/download/setup-01.03-game-01.02/AngryBirdsEpic-PS4-Game.pkg": {
+      "title_id": "PORT00229",
+      "region": "ALL",
+      "name": "AngryBirdsEpic PS4 Game",
       "version": "setup-01.03-game-01.02",
       "release": "2026-12-15",
       "size": 2143879168,
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
-    "https://github.com/tty-man/fpkg-installer/releases/download/v26.11.30.1323/fpkg-installer-26.11.30.1323.pkg": {
-      "title_id": "PORT00118",
+    "https://github.com/sunnier111/Angry-Birds-Epic-PS4-PORT/releases/download/setup-01.03-game-01.02/EpicPort-Setup.pkg": {
+      "title_id": "PORT00230",
       "region": "ALL",
-      "name": "fpkg installer",
-      "version": "26.11.30.1323",
-      "release": "2026-11-30",
-      "size": 6619136,
+      "name": "EpicPort Setup",
+      "version": "setup-01.03-game-01.02",
+      "release": "2026-12-15",
+      "size": 471924736,
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
     "https://github.com/uomar8/pcmanfm-ps4/releases/download/v01.16/PCManFM-PS4-v01.16.pkg": {
-      "title_id": "PORT00119",
+      "title_id": "PORT00231",
       "region": "ALL",
       "name": "pcmanfm ps4",
       "version": "01.16",
