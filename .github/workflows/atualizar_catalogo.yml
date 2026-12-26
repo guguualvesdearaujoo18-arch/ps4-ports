@@ -17,7 +17,7 @@ jobs:
       - name: Checkout do repositorio
         uses: actions/checkout@v4
 
-      - name: Gerar catalogo de homebrews e emuladores PS4
+      - name: Gerar HOMEBREW.json e fpkgi.json
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -77,7 +77,6 @@ jobs:
               "isage/opentyrian-ps4"
           }
 
-          # Puxa todos os repositorios oficiais do criador iHaiDeeZ e outros devs de homebrew PS4
           autores = ["iHaiDeeZ", "Graber-Dev", "isage", "Nazky", "LightningMods", "bucanero"]
           for autor in autores:
               try:
@@ -90,7 +89,6 @@ jobs:
               except Exception:
                   pass
 
-          # Busca ampliada na API do GitHub
           queries = [
               "ps4+port+pkg",
               "ps4+homebrew+game",
@@ -161,15 +159,20 @@ jobs:
                   pass
 
           print(f"Total de pacotes oficiais encontrados: {len(fpkgi_data)}")
+          payload = {"DATA": fpkgi_data}
+
+          with open("HOMEBREW.json", "w", encoding="utf-8") as f:
+              json.dump(payload, f, indent=2, ensure_ascii=False)
+
           with open("fpkgi.json", "w", encoding="utf-8") as f:
-              json.dump({"DATA": fpkgi_data}, f, indent=2, ensure_ascii=False)
+              json.dump(payload, f, indent=2, ensure_ascii=False)
           EOF
 
-      - name: Salvar fpkgi.json no repositorio
+      - name: Salvar HOMEBREW.json e fpkgi.json
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "actions@github.com"
-          git add fpkgi.json
-          git commit -m "Atualizar catalogo com devs oficiais [skip ci]" || exit 0
+          git add HOMEBREW.json fpkgi.json
+          git commit -m "Atualizar HOMEBREW.json ampliado [skip ci]" || exit 0
           git push
           
