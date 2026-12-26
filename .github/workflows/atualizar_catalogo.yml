@@ -17,12 +17,12 @@ jobs:
       - name: Checkout do repositorio
         uses: actions/checkout@v4
 
-      - name: Gerar store.db e fpkgi.json
+      - name: Gerar catalogo de homebrews e emuladores PS4
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           python3 - << 'EOF'
-          import urllib.request, json, os, re, sqlite3
+          import urllib.request, json, os, time
 
           USER = "guguualvesdearaujoo18-arch"
           REPO = "ps4-ports"
@@ -35,101 +35,116 @@ jobs:
                   return json.loads(r.read().decode("utf-8"))
 
           host_api = "api." + "github.com"
-          host_web = "github" + ".com"
-          host_raw = "raw." + "githubusercontent.com"
 
-          repos = set()
-          listas = [
-              "https://" + host_raw + "/Nazky/PS4-Ports-List/main/README.md",
-              "https://" + host_raw + "/Nazky/PS4-Ports-List/master/README.md",
-              "https://" + host_raw + "/Official-PS4-Ports/PS4-Ports-List/main/README.md"
-          ]
-          for u in listas:
+          repos = {
+              "Sonic-Mania-Decompilation/Sonic-Mania-Decompilation",
+              "rubberduckycooly/Sonic-1-2-2013-Decompilation",
+              "rubberduckycooly/Sonic-CD-11-Decompilation",
+              "Sergey-Anisimov/sonic3air-ps4",
+              "Graber-Dev/re3-ps4",
+              "Graber-Dev/reVC-ps4",
+              "Graber-Dev/OpenLara-ps4",
+              "isage/nxengine-evo-ps4",
+              "isage/devilutionX-ps4",
+              "isage/eduke32-ps4",
+              "isage/chocolate-doom-ps4",
+              "isage/quakespasm-ps4",
+              "isage/sm64-port-ps4",
+              "miowe/sm64coopdx-ps4",
+              "Nazky/UMG",
+              "turnier111/Angry-Birds-Epic-PS4-PORT",
+              "KSOFCCS/FunkinNative",
+              "fatzyk/nfsu2ps4",
+              "EmilBytee/Touhou-PS4",
+              "AndrewatZ2/xash3d-ps4-port",
+              "bielstar123-source/stremio-ps4-native",
+              "felipebascurto/caliza",
+              "esga1124-sudo/Saeko-PS4-Port",
+              "Graber-Dev/Cannonball-ps4",
+              "Graber-Dev/OpenJazz-ps4",
+              "Graber-Dev/Julius-ps4",
+              "Graber-Dev/Augustus-ps4",
+              "Graber-Dev/Dhewm3-ps4",
+              "Graber-Dev/ioq3-ps4",
+              "Graber-Dev/ScummVM-ps4",
+              "Graber-Dev/RetroArch-ps4",
+              "isage/dhewm3-ps4",
+              "isage/vcmi-ps4",
+              "isage/gemrb-ps4",
+              "isage/fheroes2-ps4",
+              "isage/corsixth-ps4",
+              "isage/openxcom-ps4",
+              "isage/opentyrian-ps4"
+          }
+
+          # Puxa todos os repositorios oficiais do criador iHaiDeeZ e outros devs de homebrew PS4
+          autores = ["iHaiDeeZ", "Graber-Dev", "isage", "Nazky", "LightningMods", "bucanero"]
+          for autor in autores:
               try:
-                  txt = urllib.request.urlopen(u, timeout=15).read().decode("utf-8")
-                  for m in re.findall(r"github\.com/([A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+)", txt):
-                      repos.add(m)
+                  u_url = "https://" + host_api + "/users/" + autor + "/repos?per_page=100"
+                  lista_repos = get_json(u_url)
+                  if isinstance(lista_repos, list):
+                      for item in lista_repos:
+                          repos.add(item["full_name"])
+                  time.sleep(0.3)
               except Exception:
                   pass
 
-          queries = ["ps4+port+pkg", "ps4+homebrew+port", "orbis+port+game"]
+          # Busca ampliada na API do GitHub
+          queries = [
+              "ps4+port+pkg",
+              "ps4+homebrew+game",
+              "orbis+port",
+              "ps4+decompilation",
+              "ps4+emulator+pkg",
+              "ps4+sonic",
+              "ps4+mario",
+              "ps4+doom",
+              "ps4+openbor"
+          ]
           for q in queries:
               try:
-                  search_url = "https://" + host_api + "/search/repositories?q=" + q + "&sort=stars&per_page=40"
+                  search_url = "https://" + host_api + "/search/repositories?q=" + q + "&sort=stars&per_page=100"
                   data = get_json(search_url)
                   for item in data.get("items", []):
                       repos.add(item["full_name"])
+                  time.sleep(0.5)
               except Exception:
                   pass
-
-          if os.path.exists("store.db"):
-              os.remove("store.db")
-
-          conn = sqlite3.connect("store.db")
-          cur = conn.cursor()
-          cur.execute("""
-          CREATE TABLE homebrews (
-              id INTEGER PRIMARY KEY,
-              title TEXT,
-              desc TEXT,
-              image TEXT,
-              package TEXT,
-              version TEXT,
-              picpath TEXT,
-              desc_1 TEXT,
-              desc_2 TEXT,
-              ReviewStars TEXT,
-              Size TEXT,
-              Author TEXT,
-              apptype TEXT,
-              pv TEXT,
-              main_icon_path TEXT,
-              main_menu_pic TEXT,
-              releaseddate TEXT,
-              number_of_downloads TEXT,
-              github_repo TEXT,
-              title_id TEXT
-          )
-          """)
 
           fpkgi_data = {}
           idx = 1
 
           for repo in sorted(repos):
-              if "PS4-Ports-List" in repo or repo.lower().startswith(USER.lower()):
+              if repo.lower().startswith(USER.lower()):
                   continue
               try:
-                  api_url = "https://" + host_api + "/repos/" + repo + "/releases/latest"
-                  rel = get_json(api_url)
+                  api_url = "https://" + host_api + "/repos/" + repo + "/releases"
+                  releases = get_json(api_url)
+                  if not isinstance(releases, list) or len(releases) == 0:
+                      continue
+
                   pkg_url = ""
                   pkg_bytes = 0
-                  pkg_size = "0 MB"
-                  for asset in rel.get("assets", []):
-                      if asset["name"].lower().endswith(".pkg"):
-                          pkg_url = asset["browser_download_url"]
-                          pkg_bytes = int(asset["size"])
-                          mb = round(pkg_bytes / (1024 * 1024), 1)
-                          pkg_size = f"{mb} MB"
+                  version = "1.00"
+                  rel_date = "2025-01-01"
+
+                  for rel in releases[:5]:
+                      for asset in rel.get("assets", []):
+                          if asset["name"].lower().endswith(".pkg"):
+                              pkg_url = asset["browser_download_url"]
+                              pkg_bytes = int(asset["size"])
+                              version = rel.get("tag_name", "1.00").lstrip("v")
+                              rel_date = rel.get("published_at", "2025-01-01")[:10]
+                              break
+                      if pkg_url:
                           break
+
                   if not pkg_url:
                       continue
 
                   title = repo.split("/")[1].replace("-", " ").replace("_", " ").strip()
-                  version = rel.get("tag_name", "1.00").lstrip("v")
                   tid = f"PORT{idx:05d}"
-                  rel_date = rel.get("published_at", "2025-01-01")[:10]
-                  author = repo.split("/")[0]
-                  gh_url = "https://" + host_web + "/" + repo
-                  icon = f"{CDN_BASE}/icon0.png"
-
-                  cur.execute("""
-                  INSERT INTO homebrews VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)
-                  """, (
-                      idx, title, f"Port oficial ({repo})", icon, pkg_url, version,
-                      "/user/app/NPXS39041/storedata/", f"Port de {title} para PS4",
-                      "Fonte: GitHub Releases Oficial", "5/5 Stars", pkg_size,
-                      author, "Game", "5.05+", icon, icon, rel_date, "100", gh_url, tid
-                  ))
 
                   fpkgi_data[pkg_url] = {
                       "title_id": tid,
@@ -139,31 +154,22 @@ jobs:
                       "release": rel_date,
                       "size": pkg_bytes,
                       "min_fw": "5.05",
-                      "cover_url": icon
+                      "cover_url": f"{CDN_BASE}/icon0.png"
                   }
                   idx += 1
               except Exception:
                   pass
 
-          conn.commit()
-          conn.close()
-
+          print(f"Total de pacotes oficiais encontrados: {len(fpkgi_data)}")
           with open("fpkgi.json", "w", encoding="utf-8") as f:
               json.dump({"DATA": fpkgi_data}, f, indent=2, ensure_ascii=False)
           EOF
 
-      - name: Criar icone padrao caso nao exista
-        run: |
-          if [ ! -f icon0.png ]; then
-            sudo apt-get update && sudo apt-get install -y imagemagick
-            convert -size 512x512 xc:#121621 -fill white -gravity center -pointsize 48 -annotate 0 "PS4\nPORTS" icon0.png
-          fi
-
-      - name: Salvar store.db e fpkgi.json no repositorio
+      - name: Salvar fpkgi.json no repositorio
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "actions@github.com"
-          git add store.db fpkgi.json icon0.png
-          git commit -m "Atualizar store.db e fpkgi.json [skip ci]" || exit 0
+          git add fpkgi.json
+          git commit -m "Atualizar catalogo com devs oficiais [skip ci]" || exit 0
           git push
           
