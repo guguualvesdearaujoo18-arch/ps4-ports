@@ -1,0 +1,41 @@
+name: Compilar Loja PS4 PKG
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout do repositório
+        uses: actions/checkout@v4
+
+      - name: Instalar OpenOrbis Toolchain e dependências
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y clang lld wget unzip dotnet-runtime-8.0 imagemagick fonts-roboto
+          gh release download v0.5.3 --repo OpenOrbis/OpenOrbis-PS4-Toolchain --pattern "*.zip"
+          unzip -q OpenOrbis-PS4-Toolchain-v0.5.3.zip -d /opt/OpenOrbis
+          echo "OO_PS4_TOOLCHAIN=/opt/OpenOrbis" >> $GITHUB_ENV
+          echo "DOTNET_ROLL_FORWARD=Major" >> $GITHUB_ENV
+
+      - name: Garantir assets (icon0.png e font.ttf)
+        run: |
+          mkdir -p assets
+          if [ ! -f assets/font.ttf ]; then
+            cp /usr/share/fonts/truetype/roboto/unhinted/RobotoTTF/Roboto-Regular.ttf assets/font.ttf
+          fi
+          
+            - name: Compilar e Empacotar PKG
+        run: make
+
+      - name: Publicar PortsStore.pkg nos Artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: PortsStore-PS4-PKG
+          path: PortsStore.pkg
+          
