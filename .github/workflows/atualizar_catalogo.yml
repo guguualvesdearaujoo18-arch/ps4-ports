@@ -1,4 +1,4 @@
-name: Atualizar Catalogo Automaticamente
+name: Atualizar Catalogo HB-Store
 
 on:
   schedule:
@@ -12,101 +12,96 @@ jobs:
   sync-ports:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout do repositório
+      - name: Checkout do repositorio
         uses: actions/checkout@v4
 
-      - name: Buscar ports e links PKG oficiais no GitHub
+      - name: Gerar api.php no padrao HB-Store
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           python3 - << 'EOF'
-          import urllib.request, json, re, os
+          import urllib.request, json, os, re
 
-          BASE_RAW = "https://raw." + "githubusercontent.com"
-          BASE_API = "https://api." + "github.com"
-          URL_MD = BASE_RAW + "/CaptainTuckerRvB/PS4-Native-Ports-Recomps-Emulators-Apps-Directory/main/docs/native-ports.md"
+          USER = "guguualvesdearaujoo18-arch"
+          REPO = "ps4-ports"
+          CDN_BASE = f"https://{USER}.github.io/{REPO}"
+          HEADERS = {"User-Agent": "PS4-Ports-Sync", "Authorization": f"token {os.environ['GH_TOKEN']}"}
 
-          headers = {
-              "User-Agent": "PS4-Ports-Store-Bot",
-              "Authorization": f"Bearer {os.environ.get('GH_TOKEN', '')}"
-          }
+          def get_json(url):
+              req = urllib.request.Request(url, headers=HEADERS)
+              with urllib.request.urlopen(req, timeout=20) as r:
+                  return json.loads(r.read().decode("utf-8"))
 
-          # Regras conhecidas de pasta/arquivo/assinatura para os ports principais
-          regras = {
-              "shipofharkinian": ("/data/soh/", "oot.z64", 30000000, "80371240"),
-              "2ship2harkinian": ("/data/2ship/", "mm.z64", 30000000, "80371240"),
-              "conker": ("/data/conker/", "conker.z64", 60000000, "80371240"),
-              "sm64": ("/data/sm64/", "sm64.z64", 8000000, "80371240"),
-              "devilutionx": ("/data/devilutionx/", "DIABDAT.MPQ", 500000000, "4D50511A"),
-              "sonicmania": ("/data/SonicMania/", "Data.rsdk", 180000000, "5253444B"),
-              "re3": ("/data/gta3/", "gta3.exe", 2000000, "4D5A"),
-              "revc": ("/data/gtavc/", "gta-vc.exe", 2000000, "4D5A"),
-              "orangebox": ("/data/orangebox/", "hl2/hl2_pak_dir.vpk", 100000, "3412AA55"),
-              "css": ("/data/css/", "cstrike/cstrike_pak_dir.vpk", 100000, "3412AA55"),
-              "smw": ("/data/dumps_originais/", "smw_base.nsp", 3500000000, "50465330"),
-              "ssbu": ("/data/dumps_originais/", "ssbu_base.nsp", 15000000000, "50465330"),
-              "botw": ("/data/dumps_originais/", "botw_base.nsp", 13000000000, "50465330")
-          }
+          raw_readme = urllib.request.urlopen(
+              "https://githubusercontent.com", timeout=20
+          ).read().decode("utf-8")
 
-          def buscar_url_pkg_release(owner_repo):
-              url = f"{BASE_API}/repos/{owner_repo}/releases"
-              req = urllib.request.Request(url, headers=headers)
+          repos = set(re.findall(r"https://github\.com/([A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+)", raw_readme))
+          packages = []
+          idx = 1
+
+          for repo in sorted(repos):
+              if "PS4-Ports-List" in repo:
+                  continue
               try:
-                  with urllib.request.urlopen(req, timeout=10) as resp:
-                      releases = json.loads(resp.read().decode("utf-8"))
-                      for rel in releases:
-                          for asset in rel.get("assets", []):
-                              if asset.get("name", "").lower().endswith(".pkg"):
-                                  return asset.get("browser_download_url", "")
+                  rel = get_json(f"https://github.com{repo}/releases/latest")
+                  pkg_url = ""
+                  pkg_size = "0 MB"
+                  for asset in rel.get("assets", []):
+                      if asset["name"].lower().endswith(".pkg"):
+                          pkg_url = asset["browser_download_url"]
+                          mb = round(asset["size"] / (1024 * 1024), 1)
+                          pkg_size = f"{mb} MB"
+                          break
+                  if not pkg_url:
+                      continue
+
+                  title = repo.split("/")[1].replace("-", " ").replace("_", " ").strip()
+                  version = rel.get("tag_name", "1.00").lstrip("v")
+                  tid = f"PORT{idx:05d}"
+
+                  packages.append({
+                      "id": str(idx),
+                      "name": title,
+                      "desc": f"Port oficial ({repo})",
+                      "image": f"{CDN_BASE}/icon0.png",
+                      "package": pkg_url,
+                      "version": version,
+                      "picpath": "/user/app/NPXS39041/storedata/",
+                      "desc_1": f"Port de {title} para PS4",
+                      "desc_2": "Fonte: GitHub Releases Oficial",
+                      "ReviewStars": "5/5 Stars",
+                      "Size": pkg_size,
+                      "Author": repo.split("/")[0],
+                      "apptype": "Game",
+                      "pv": "5.05+",
+                      "main_icon_path": f"{CDN_BASE}/icon0.png",
+                      "main_menu_pic": f"{CDN_BASE}/icon0.png",
+                      "releaseddate": rel.get("published_at", "2025-01-01")[:10],
+                      "number_of_downloads": "100",
+                      "github_repo": f"https://github.com{repo}",
+                      "title_id": tid
+                  })
+                  idx += 1
               except Exception:
                   pass
-              return ""
 
-          req_md = urllib.request.Request(URL_MD, headers=headers)
-          md = urllib.request.urlopen(req_md).read().decode("utf-8", errors="ignore")
-
-          links = re.findall(r'\[([^\]]+)\]\((https://github\.com/([^/\)]+/[^/\)]+))[^\)]*\)', md)
-          ports_encontrados = []
-          vistos = set()
-
-          for nome, full_url, owner_repo in links:
-              nome_limpo = nome.strip()
-              chave = owner_repo.lower()
-              if chave in vistos or "captaintuckerrvb" in chave:
-                  continue
-              vistos.add(chave)
-
-              url_pkg = buscar_url_pkg_release(owner_repo)
-              if not url_pkg:
-                  continue # Só adiciona na loja se tiver .pkg oficial disponível para baixar
-
-              pasta, arq, tam, magic = ("/data/dumps_originais/", "game_dump.bin", 10000000, "")
-              for k, v in regras.items():
-                  if k in chave or k in nome_limpo.lower().replace(" ", ""):
-                      pasta, arq, tam, magic = v
-                      break
-
-              slug = re.sub(r'[^A-Z0-9]', '', nome_limpo.upper())[:9].ljust(9, '0')
-              ports_encontrados.append({
-                  "id": f"IV0000-{slug}_00-PORTPS4AUTO00000",
-                  "nome": nome_limpo,
-                  "pasta_esperada": pasta,
-                  "arquivo_obrigatorio": arq,
-                  "tamanho_minimo": tam,
-                  "magic_hex": magic,
-                  "sha256_16mb": "",
-                  "url_pkg": url_pkg
-              })
-
-          with open("catalogo.json", "w", encoding="utf-8") as f:
-              json.dump({"ports": ports_encontrados}, f, indent=2, ensure_ascii=False)
-
-          print(f"Catalogo gerado automaticamente com {len(ports_encontrados)} ports com PKG!")
+          with open("api.php", "w", encoding="utf-8") as f:
+              json.dump({"packages": packages}, f, indent=2, ensure_ascii=False)
           EOF
 
-      - name: Salvar catalogo.json atualizado no repositório
+      - name: Criar icone padrao caso nao exista
+        run: |
+          if [ ! -f icon0.png ]; then
+            sudo apt-get update && sudo apt-get install -y imagemagick
+            convert -size 512x512 xc:#121621 -fill white -gravity center -pointsize 48 -annotate 0 "PS4\nPORTS" icon0.png
+          fi
+
+      - name: Salvar api.php no repositorio
         run: |
           git config user.name "github-actions[bot]"
-           git config user.email "bot@ps4ports.local"
-          git add catalogo.json
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Sincroniza catalogo oficial de ports" && git push)
+          git config user.email "github-actions[bot]@https://github.com"
+          git add api.php icon0.png
+          git commit -m "Atualizar api.php HB-Store" || exit 0
+          git push
+          
