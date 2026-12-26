@@ -22,7 +22,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           python3 - << 'EOF'
-          import urllib.request, json, os, re
+          import urllib.request, urllib.parse, json, os, re
 
           USER = "guguualvesdearaujoo18-arch"
           REPO = "ps4-ports"
@@ -34,19 +34,42 @@ jobs:
               with urllib.request.urlopen(req, timeout=20) as r:
                   return json.loads(r.read().decode("utf-8"))
 
+          host_api = "api." + "github.com"
+          host_web = "github" + ".com"
           host_raw = "raw." + "githubusercontent.com"
-          list_url = "https://" + host_raw + "/Nazky/PS4-Ports-List/main/README.md"
-          raw_readme = urllib.request.urlopen(list_url, timeout=20).read().decode("utf-8")
 
-          repos = set(re.findall(r"github\.com/([A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+)", raw_readme))
+          repos = set()
+
+          # 1. Tenta listas conhecidas da comunidade (ignora se alguma estiver offline)
+          listas = [
+              "https://" + host_raw + "/Nazky/PS4-Ports-List/main/README.md",
+              "https://" + host_raw + "/Nazky/PS4-Ports-List/master/README.md",
+              "https://" + host_raw + "/Official-PS4-Ports/PS4-Ports-List/main/README.md"
+          ]
+          for u in listas:
+              try:
+                  txt = urllib.request.urlopen(u, timeout=15).read().decode("utf-8")
+                  for m in re.findall(r"github\.com/([A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+)", txt):
+                      repos.add(m)
+              except Exception:
+                  pass
+
+          # 2. Busca automaticamente repositorios de ports PS4 na API oficial do GitHub
+          queries = ["ps4+port+pkg", "ps4+homebrew+port", "orbis+port+game"]
+          for q in queries:
+              try:
+                  search_url = "https://" + host_api + "/search/repositories?q=" + q + "&sort=stars&per_page=40"
+                  data = get_json(search_url)
+                  for item in data.get("items", []):
+                      repos.add(item["full_name"])
+              except Exception:
+                  pass
+
           packages = []
           idx = 1
 
-          host_api = "api." + "github.com"
-          host_web = "github" + ".com"
-
           for repo in sorted(repos):
-              if "PS4-Ports-List" in repo:
+              if "PS4-Ports-List" in repo or repo.lower().startswith(USER.lower()):
                   continue
               try:
                   api_url = "https://" + host_api + "/repos/" + repo + "/releases/latest"
@@ -92,6 +115,7 @@ jobs:
               except Exception:
                   pass
 
+          print(f"Total de ports encontrados com PKG: {len(packages)}")
           with open("api.php", "w", encoding="utf-8") as f:
               json.dump({"packages": packages}, f, indent=2, ensure_ascii=False)
           EOF
