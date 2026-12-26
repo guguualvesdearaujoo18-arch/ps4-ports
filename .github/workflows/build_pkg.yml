@@ -9,10 +9,10 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout do repositório
+      - name: Checkout do repositorio
         uses: actions/checkout@v4
 
-      - name: Instalar OpenOrbis Toolchain e dependências
+      - name: Instalar OpenOrbis Toolchain e dependencias
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -23,14 +23,19 @@ jobs:
           echo "OO_PS4_TOOLCHAIN=/opt/OpenOrbis" >> $GITHUB_ENV
           echo "DOTNET_ROLL_FORWARD=Major" >> $GITHUB_ENV
 
-      - name: Garantir assets (icon0.png e font.ttf)
+      - name: Preparar assets e Makefile
         run: |
           mkdir -p assets
           if [ ! -f assets/font.ttf ]; then
             cp /usr/share/fonts/truetype/roboto/unhinted/RobotoTTF/Roboto-Regular.ttf assets/font.ttf
           fi
-          
-            - name: Compilar e Empacotar PKG
+          if [ ! -f assets/icon0.png ]; then
+            convert -size 512x512 xc:#121621 -fill white -gravity center -pointsize 48 -annotate 0 "PORTS\nSTORE" assets/icon0.png
+          fi
+          sed -i 's/^        /\t/g' Makefile
+          sed -i 's/^    /\t/g' Makefile
+
+      - name: Compilar e Empacotar PKG
         run: make
 
       - name: Publicar PortsStore.pkg nos Artifacts
