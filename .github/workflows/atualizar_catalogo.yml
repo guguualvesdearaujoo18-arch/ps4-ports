@@ -17,12 +17,12 @@ jobs:
       - name: Checkout do repositorio
         uses: actions/checkout@v4
 
-      - name: Gerar api.php no padrao HB-Store
+      - name: Gerar store.db e fpkgi.json
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           python3 - << 'EOF'
-          import urllib.request, urllib.parse, json, os, re
+          import urllib.request, json, os, re, sqlite3
 
           USER = "guguualvesdearaujoo18-arch"
           REPO = "ps4-ports"
@@ -39,8 +39,6 @@ jobs:
           host_raw = "raw." + "githubusercontent.com"
 
           repos = set()
-
-          # 1. Tenta listas conhecidas da comunidade (ignora se alguma estiver offline)
           listas = [
               "https://" + host_raw + "/Nazky/PS4-Ports-List/main/README.md",
               "https://" + host_raw + "/Nazky/PS4-Ports-List/master/README.md",
@@ -54,7 +52,6 @@ jobs:
               except Exception:
                   pass
 
-          # 2. Busca automaticamente repositorios de ports PS4 na API oficial do GitHub
           queries = ["ps4+port+pkg", "ps4+homebrew+port", "orbis+port+game"]
           for q in queries:
               try:
@@ -65,7 +62,37 @@ jobs:
               except Exception:
                   pass
 
-          packages = []
+          if os.path.exists("store.db"):
+              os.remove("store.db")
+
+          conn = sqlite3.connect("store.db")
+          cur = conn.cursor()
+          cur.execute("""
+          CREATE TABLE homebrews (
+              id INTEGER PRIMARY KEY,
+              title TEXT,
+              desc TEXT,
+              image TEXT,
+              package TEXT,
+              version TEXT,
+              picpath TEXT,
+              desc_1 TEXT,
+              desc_2 TEXT,
+              ReviewStars TEXT,
+              Size TEXT,
+              Author TEXT,
+              apptype TEXT,
+              pv TEXT,
+              main_icon_path TEXT,
+              main_menu_pic TEXT,
+              releaseddate TEXT,
+              number_of_downloads TEXT,
+              github_repo TEXT,
+              title_id TEXT
+          )
+          """)
+
+          fpkgi_data = {}
           idx = 1
 
           for repo in sorted(repos):
@@ -75,11 +102,13 @@ jobs:
                   api_url = "https://" + host_api + "/repos/" + repo + "/releases/latest"
                   rel = get_json(api_url)
                   pkg_url = ""
+                  pkg_bytes = 0
                   pkg_size = "0 MB"
                   for asset in rel.get("assets", []):
                       if asset["name"].lower().endswith(".pkg"):
                           pkg_url = asset["browser_download_url"]
-                          mb = round(asset["size"] / (1024 * 1024), 1)
+                          pkg_bytes = int(asset["size"])
+                          mb = round(pkg_bytes / (1024 * 1024), 1)
                           pkg_size = f"{mb} MB"
                           break
                   if not pkg_url:
@@ -88,36 +117,39 @@ jobs:
                   title = repo.split("/")[1].replace("-", " ").replace("_", " ").strip()
                   version = rel.get("tag_name", "1.00").lstrip("v")
                   tid = f"PORT{idx:05d}"
+                  rel_date = rel.get("published_at", "2025-01-01")[:10]
+                  author = repo.split("/")[0]
+                  gh_url = "https://" + host_web + "/" + repo
+                  icon = f"{CDN_BASE}/icon0.png"
 
-                  packages.append({
-                      "id": str(idx),
+                  cur.execute("""
+                  INSERT INTO homebrews VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)
+                  """, (
+                      idx, title, f"Port oficial ({repo})", icon, pkg_url, version,
+                      "/user/app/NPXS39041/storedata/", f"Port de {title} para PS4",
+                      "Fonte: GitHub Releases Oficial", "5/5 Stars", pkg_size,
+                      author, "Game", "5.05+", icon, icon, rel_date, "100", gh_url, tid
+                  ))
+
+                  fpkgi_data[pkg_url] = {
+                      "title_id": tid,
+                      "region": "ALL",
                       "name": title,
-                      "desc": f"Port oficial ({repo})",
-                      "image": f"{CDN_BASE}/icon0.png",
-                      "package": pkg_url,
                       "version": version,
-                      "picpath": "/user/app/NPXS39041/storedata/",
-                      "desc_1": f"Port de {title} para PS4",
-                      "desc_2": "Fonte: GitHub Releases Oficial",
-                      "ReviewStars": "5/5 Stars",
-                      "Size": pkg_size,
-                      "Author": repo.split("/")[0],
-                      "apptype": "Game",
-                      "pv": "5.05+",
-                      "main_icon_path": f"{CDN_BASE}/icon0.png",
-                      "main_menu_pic": f"{CDN_BASE}/icon0.png",
-                      "releaseddate": rel.get("published_at", "2025-01-01")[:10],
-                      "number_of_downloads": "100",
-                      "github_repo": "https://" + host_web + "/" + repo,
-                      "title_id": tid
-                  })
+                      "release": rel_date,
+                      "size": pkg_bytes,
+                      "min_fw": "5.05",
+                      "cover_url": icon
+                  }
                   idx += 1
               except Exception:
                   pass
 
-          print(f"Total de ports encontrados com PKG: {len(packages)}")
-          with open("api.php", "w", encoding="utf-8") as f:
-              json.dump({"packages": packages}, f, indent=2, ensure_ascii=False)
+          conn.commit()
+          conn.close()
+
+          with open("fpkgi.json", "w", encoding="utf-8") as f:
+              json.dump({"DATA": fpkgi_data}, f, indent=2, ensure_ascii=False)
           EOF
 
       - name: Criar icone padrao caso nao exista
@@ -127,11 +159,11 @@ jobs:
             convert -size 512x512 xc:#121621 -fill white -gravity center -pointsize 48 -annotate 0 "PS4\nPORTS" icon0.png
           fi
 
-      - name: Salvar api.php no repositorio
+      - name: Salvar store.db e fpkgi.json no repositorio
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "actions@github.com"
-          git add api.php icon0.png
-          git commit -m "Atualizar api.php HB-Store [skip ci]" || exit 0
+          git add store.db fpkgi.json icon0.png
+          git commit -m "Atualizar store.db e fpkgi.json [skip ci]" || exit 0
           git push
           
