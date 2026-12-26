@@ -189,11 +189,13 @@ jobs:
               json.dump(payload, f, indent=2, ensure_ascii=False)
           EOF
 
-      - name: Salvar HOMEBREW.json e fpkgi.json
+            - name: Salvar HOMEBREW.json e manter repositorio ativo
         run: |
+          date -u +"%Y-%m-%d %H:%M:%S UTC" > ultimo_check.txt
           git config user.name "github-actions[bot]"
           git config user.email "actions@github.com"
-          git add HOMEBREW.json fpkgi.json
-          git commit -m "Expandir catalogo maximo de ports PS4 [skip ci]" || exit 0
+          git add HOMEBREW.json fpkgi.json ultimo_check.txt
+          git commit -m "Atualizar catalogo e registro diario [skip ci]" || exit 0
           git push
+          
           
