@@ -34,18 +34,22 @@ jobs:
               with urllib.request.urlopen(req, timeout=20) as r:
                   return json.loads(r.read().decode("utf-8"))
 
-          list_url = "https://" + "https://githubusercontent.com" + "/Nazky/PS4-Ports-List/main/README.md"
+          host_raw = "raw." + "githubusercontent.com"
+          list_url = "https://" + host_raw + "/Nazky/PS4-Ports-List/main/README.md"
           raw_readme = urllib.request.urlopen(list_url, timeout=20).read().decode("utf-8")
 
-          repos = set(re.findall(r"https://github\.com/([A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+)", raw_readme))
+          repos = set(re.findall(r"github\.com/([A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+)", raw_readme))
           packages = []
           idx = 1
+
+          host_api = "api." + "github.com"
+          host_web = "github" + ".com"
 
           for repo in sorted(repos):
               if "PS4-Ports-List" in repo:
                   continue
               try:
-                  api_url = "https://" + "https://github.com" + "/repos/" + repo + "/releases/latest"
+                  api_url = "https://" + host_api + "/repos/" + repo + "/releases/latest"
                   rel = get_json(api_url)
                   pkg_url = ""
                   pkg_size = "0 MB"
@@ -81,7 +85,7 @@ jobs:
                       "main_menu_pic": f"{CDN_BASE}/icon0.png",
                       "releaseddate": rel.get("published_at", "2025-01-01")[:10],
                       "number_of_downloads": "100",
-                      "github_repo": "https://" + "github.com/" + repo,
+                      "github_repo": "https://" + host_web + "/" + repo,
                       "title_id": tid
                   })
                   idx += 1
@@ -102,7 +106,7 @@ jobs:
       - name: Salvar api.php no repositorio
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@https://github.com"
+          git config user.email "actions@github.com"
           git add api.php icon0.png
           git commit -m "Atualizar api.php HB-Store [skip ci]" || exit 0
           git push
