@@ -17,12 +17,12 @@ jobs:
       - name: Checkout do repositorio
         uses: actions/checkout@v4
 
-      - name: Gerar HOMEBREW.json e fpkgi.json
+      - name: Gerar catalogo maximo de ports PS4
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           python3 - << 'EOF'
-          import urllib.request, json, os, time
+          import urllib.request, json, os, re, time
 
           USER = "guguualvesdearaujoo18-arch"
           REPO = "ps4-ports"
@@ -35,6 +35,7 @@ jobs:
                   return json.loads(r.read().decode("utf-8"))
 
           host_api = "api." + "github.com"
+          host_raw = "raw." + "githubusercontent.com"
 
           repos = {
               "Sonic-Mania-Decompilation/Sonic-Mania-Decompilation",
@@ -77,7 +78,29 @@ jobs:
               "isage/opentyrian-ps4"
           }
 
-          autores = ["iHaiDeeZ", "Graber-Dev", "isage", "Nazky", "LightningMods", "bucanero"]
+          # 1. Ler diretorios comunitarios de ports PS4
+          listas_md = [
+              "https://" + host_raw + "/CaptainTuckerRvB/PS4-Native-Ports-Recomps-Emulators-Apps-Directory/main/docs/native-ports.md",
+              "https://" + host_raw + "/CaptainTuckerRvB/PS4-Native-Ports-Recomps-Emulators-Apps-Directory/main/docs/recomps.md",
+              "https://" + host_raw + "/CaptainTuckerRvB/PS4-Native-Ports-Recomps-Emulators-Apps-Directory/main/docs/emulators.md",
+              "https://" + host_raw + "/CaptainTuckerRvB/PS4-Native-Ports-Recomps-Emulators-Apps-Directory/main/docs/apps.md",
+              "https://" + host_raw + "/Nazky/PS4-Ports-List/main/README.md"
+          ]
+          for u in listas_md:
+              try:
+                  txt = urllib.request.urlopen(u, timeout=15).read().decode("utf-8", errors="ignore")
+                  for m in re.findall(r"github\.com/([A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+)", txt):
+                      repos.add(m.rstrip("/"))
+              except Exception:
+                  pass
+
+          # 2. Puxar todos os repositorios dos principais devs de PS4
+          autores = [
+              "iHaiDeeZ", "Graber-Dev", "isage", "Nazky", "LightningMods",
+              "bucanero", "Lapy055", "fgsfdsfgs", "hippie68", "Sleirsgoevy",
+              "OpenOrbis", "master-s", "m0rph3us1987", "Sistro", "ctn123",
+              "Scene-Collective", "PS4-Homebrew"
+          ]
           for autor in autores:
               try:
                   u_url = "https://" + host_api + "/users/" + autor + "/repos?per_page=100"
@@ -85,20 +108,18 @@ jobs:
                   if isinstance(lista_repos, list):
                       for item in lista_repos:
                           repos.add(item["full_name"])
-                  time.sleep(0.3)
+                  time.sleep(0.25)
               except Exception:
                   pass
 
+          # 3. Busca ampliada em 20 categorias
           queries = [
-              "ps4+port+pkg",
-              "ps4+homebrew+game",
-              "orbis+port",
-              "ps4+decompilation",
-              "ps4+emulator+pkg",
-              "ps4+sonic",
-              "ps4+mario",
-              "ps4+doom",
-              "ps4+openbor"
+              "ps4+port+pkg", "ps4+homebrew+game", "orbis+port",
+              "ps4+decompilation", "ps4+recompiled", "ps4+emulator+pkg",
+              "ps4+sonic", "ps4+mario", "ps4+doom", "ps4+gta",
+              "ps4+openbor", "ps4+sdl2", "ps4+unity+homebrew",
+              "ps4+godot", "ps4+quake", "ps4+zelda", "ps4+rpg",
+              "orbisdev+game", "openorbis+game", "ps4+homebrew+pkg"
           ]
           for q in queries:
               try:
@@ -106,7 +127,7 @@ jobs:
                   data = get_json(search_url)
                   for item in data.get("items", []):
                       repos.add(item["full_name"])
-                  time.sleep(0.5)
+                  time.sleep(0.4)
               except Exception:
                   pass
 
@@ -114,10 +135,10 @@ jobs:
           idx = 1
 
           for repo in sorted(repos):
-              if repo.lower().startswith(USER.lower()):
+              if repo.lower().startswith(USER.lower()) or "captaintuckerrvb" in repo.lower():
                   continue
               try:
-                  api_url = "https://" + host_api + "/repos/" + repo + "/releases"
+                  api_url = "https://" + host_api + "/repos/" + repo + "/releases?per_page=10"
                   releases = get_json(api_url)
                   if not isinstance(releases, list) or len(releases) == 0:
                       continue
@@ -127,7 +148,7 @@ jobs:
                   version = "1.00"
                   rel_date = "2025-01-01"
 
-                  for rel in releases[:5]:
+                  for rel in releases:
                       for asset in rel.get("assets", []):
                           if asset["name"].lower().endswith(".pkg"):
                               pkg_url = asset["browser_download_url"]
@@ -141,7 +162,7 @@ jobs:
                   if not pkg_url:
                       continue
 
-                  title = repo.split("/")[1].replace("-", " ").replace("_", " ").strip()
+                  title = repo.split("/").replace("-", " ").replace("_", " ").strip()
                   tid = f"PORT{idx:05d}"
 
                   fpkgi_data[pkg_url] = {
@@ -173,6 +194,6 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "actions@github.com"
           git add HOMEBREW.json fpkgi.json
-          git commit -m "Atualizar HOMEBREW.json ampliado [skip ci]" || exit 0
+          git commit -m "Expandir catalogo maximo de ports PS4 [skip ci]" || exit 0
           git push
           
