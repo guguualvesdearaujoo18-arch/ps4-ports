@@ -12,12 +12,17 @@ jobs:
       - name: Checkout do repositorio
         uses: actions/checkout@v4
 
+      - name: Configurar .NET 8
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+
       - name: Instalar OpenOrbis Toolchain e dependencias
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           sudo apt-get update
-          sudo apt-get install -y clang lld wget unzip dotnet-runtime-8.0 imagemagick fonts-roboto
+          sudo apt-get install -y clang lld wget unzip imagemagick fonts-roboto
           gh release download v0.5.3 --repo OpenOrbis/OpenOrbis-PS4-Toolchain --pattern "*.zip"
           unzip -q OpenOrbis-PS4-Toolchain-v0.5.3.zip -d /opt/OpenOrbis
           echo "OO_PS4_TOOLCHAIN=/opt/OpenOrbis" >> $GITHUB_ENV
