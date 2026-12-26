@@ -78,7 +78,6 @@ jobs:
               "isage/opentyrian-ps4"
           }
 
-          # 1. Ler diretorios comunitarios de ports PS4
           listas_md = [
               "https://" + host_raw + "/CaptainTuckerRvB/PS4-Native-Ports-Recomps-Emulators-Apps-Directory/main/docs/native-ports.md",
               "https://" + host_raw + "/CaptainTuckerRvB/PS4-Native-Ports-Recomps-Emulators-Apps-Directory/main/docs/recomps.md",
@@ -94,7 +93,6 @@ jobs:
               except Exception:
                   pass
 
-          # 2. Puxar todos os repositorios dos principais devs de PS4
           autores = [
               "iHaiDeeZ", "Graber-Dev", "isage", "Nazky", "LightningMods",
               "bucanero", "Lapy055", "fgsfdsfgs", "hippie68", "Sleirsgoevy",
@@ -112,7 +110,6 @@ jobs:
               except Exception:
                   pass
 
-          # 3. Busca ampliada em 20 categorias
           queries = [
               "ps4+port+pkg", "ps4+homebrew+game", "orbis+port",
               "ps4+decompilation", "ps4+recompiled", "ps4+emulator+pkg",
@@ -162,7 +159,7 @@ jobs:
                   if not pkg_url:
                       continue
 
-                  title = repo.split("/").replace("-", " ").replace("_", " ").strip()
+                  title = repo.split("/")[-1].replace("-", " ").replace("_", " ").strip()
                   tid = f"PORT{idx:05d}"
 
                   fpkgi_data[pkg_url] = {
@@ -189,7 +186,7 @@ jobs:
               json.dump(payload, f, indent=2, ensure_ascii=False)
           EOF
 
-            - name: Salvar HOMEBREW.json e manter repositorio ativo
+      - name: Salvar HOMEBREW.json e manter repositorio ativo
         run: |
           date -u +"%Y-%m-%d %H:%M:%S UTC" > ultimo_check.txt
           git config user.name "github-actions[bot]"
@@ -197,5 +194,4 @@ jobs:
           git add HOMEBREW.json fpkgi.json ultimo_check.txt
           git commit -m "Atualizar catalogo e registro diario [skip ci]" || exit 0
           git push
-          
           
