@@ -2370,8 +2370,18 @@
       "min_fw": "5.05",
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
-    "https://github.com/tmesa-dev/ghost-library/releases/download/v1.4.4/Ghost-Library-1.4.4.pkg": {
+    "https://github.com/theendwiki/tew-ps4/releases/download/v0.6.0/tew-ps4.pkg": {
       "title_id": "PORT00238",
+      "region": "ALL",
+      "name": "tew ps4",
+      "version": "0.6.0",
+      "release": "2027-01-01",
+      "size": 8585216,
+      "min_fw": "5.05",
+      "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
+    },
+    "https://github.com/tmesa-dev/ghost-library/releases/download/v1.4.4/Ghost-Library-1.4.4.pkg": {
+      "title_id": "PORT00239",
       "region": "ALL",
       "name": "ghost library",
       "version": "1.4.4",
@@ -2381,7 +2391,7 @@
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
     "https://github.com/tmesa-dev/ghost-library/releases/download/v1.4.3/Ghost-Library-1.4.3.pkg": {
-      "title_id": "PORT00239",
+      "title_id": "PORT00240",
       "region": "ALL",
       "name": "ghost library",
       "version": "1.4.3",
@@ -2391,7 +2401,7 @@
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
     "https://github.com/tmesa-dev/ghost-library/releases/download/v1.4.2/Ghost-Library-1.4.2.pkg": {
-      "title_id": "PORT00240",
+      "title_id": "PORT00241",
       "region": "ALL",
       "name": "ghost library",
       "version": "1.4.2",
@@ -2401,7 +2411,7 @@
       "cover_url": "https://guguualvesdearaujoo18-arch.github.io/ps4-ports/icon0.png"
     },
     "https://github.com/uomar8/pcmanfm-ps4/releases/download/v01.16/PCManFM-PS4-v01.16.pkg": {
-      "title_id": "PORT00241",
+      "title_id": "PORT00242",
       "region": "ALL",
       "name": "pcmanfm ps4",
       "version": "01.16",
